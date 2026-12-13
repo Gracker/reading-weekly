@@ -1,3 +1,179 @@
 {
-  "ids": []
+  "ids": [
+    {
+      "id": "https://juejin.cn/post/7589903499599347766",
+      "issue": "2026-01",
+      "title": "聊聊2026年Android开发会是什么样"
+    },
+    {
+      "id": "https://stephango.com/vault",
+      "issue": "2026-01",
+      "title": "How I use Obsidian"
+    },
+    {
+      "id": "https://x.com/dotey/status/2011230297283584136",
+      "issue": "2026-01",
+      "title": "翻译：代码日趋廉价，软件依然昂贵"
+    },
+    {
+      "id": "https://juejin.cn/post/7587845752681807935",
+      "issue": "2026-01",
+      "title": "2025 年终醒悟，AI 让我误以为自己很强，未来程序员的转型之路"
+    },
+    {
+      "id": "https://world.hey.com/dhh/promoting-ai-agents-3ee04945",
+      "issue": "2026-01",
+      "title": "Promoting AI agents"
+    },
+    {
+      "id": "https://juejin.cn/post/7484456544223920180",
+      "issue": "2026-01",
+      "title": "使用Perfetto进行流畅度分析"
+    },
+    {
+      "id": "https://juejin.cn/post/7604757482005053503",
+      "issue": "2026-01",
+      "title": "10万人都在用的 top10 skills，我帮你试了"
+    },
+    {
+      "id": "https://juejin.cn/post/7612812060795093002",
+      "issue": "2026-01",
+      "title": "Android17 为什么重写 MessageQueue"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247487828&idx=1&sn=034951b9b8e19a685149754b8d3c21cb",
+      "issue": "2026-01",
+      "title": "Claude Code 2.1 发布：一口气更新了80多个功能特性"
+    },
+    {
+      "id": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "issue": "2026-01",
+      "title": "Demystifying evals for AI agents"
+    },
+    {
+      "id": "https://juejin.cn/post/7600665529112150016",
+      "issue": "2026-01",
+      "title": "一个好的开发可能用不好 AI"
+    },
+    {
+      "id": "https://juejin.cn/post/7596710680897863686",
+      "issue": "2026-01",
+      "title": "2026年了，Android开发该如何调试布局"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247492537&idx=1&sn=6d7033b1f9d94c9b77977840e039d4c1",
+      "issue": "2026-01",
+      "title": "Sam Altman 与开发者的一小时：GPT-5 搞砸了、招聘放缓、以及 2026 年最担心的事"
+    },
+    {
+      "id": "https://juejin.cn/post/7592241336290033715",
+      "issue": "2026-01",
+      "title": "Luban 2：简洁高效的Android图片压缩库"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484591&idx=1&sn=8a5805d788f9872a1633ad79e69e01fc",
+      "issue": "2026-01",
+      "title": "一篇OSDI2025性能优化论文"
+    },
+    {
+      "id": "https://juejin.cn/post/7610233341305389099",
+      "issue": "2026-01",
+      "title": "Android 17 有什么需要适配的？2026 Android 禁止侧载又是什么？"
+    },
+    {
+      "id": "https://youmind.com/s/Q8qqsFCOAdt2sU",
+      "issue": "2026-01",
+      "title": "2026 AI First 系列（一）：从助手到智能体——代理工程时代的到来"
+    },
+    {
+      "id": "https://juejin.cn/post/7614897667961143347",
+      "issue": "2026-01",
+      "title": "什么 AI 写 Android 最好用？官方做了一个基准测试排名"
+    },
+    {
+      "id": "https://juejin.cn/post/7605097326727266350",
+      "issue": "2026-01",
+      "title": "Android Studio Panda 1 正式版来了：JDK 终于不用手动配了，内存泄漏也有原生方案了"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484539&idx=1&sn=b64dba08f19d4b8585b8bda1190d5ed2",
+      "issue": "2026-01",
+      "title": "在国内，做技术的人为啥很难坐稳领导岗位？"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzI3MjI4Njk0Ng%3D%3D&mid=2247484638&idx=1&sn=3c7b54613484607418bc8758b4468c22",
+      "issue": "2026-01",
+      "title": "这两天重度使用 opencode 后引发的一些关于 agent 的感想"
+    },
+    {
+      "id": "https://juejin.cn/post/7601077290682286132",
+      "issue": "2026-01",
+      "title": "火爆全网的Skills，看这一篇就够了！"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg%3D%3D&mid=2247493306&idx=1&sn=46cab1550029a92ad4df67270aab7a64",
+      "issue": "2026-01",
+      "title": "性能优化提效：App冷启动优化测试干货分享（一）"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081714&idx=1&sn=a34a6b4dac1ee39f1a137b187e4a98e1",
+      "issue": "2026-01",
+      "title": "RenderDoc 分析王者荣耀游戏"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081720&idx=1&sn=78f3750467f4d1b68f68315c0526189f",
+      "issue": "2026-01",
+      "title": "Android  shader cache 进一步优化"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzI3NzY4OTEzMA%3D%3D&mid=2247488829&idx=1&sn=07f30eb753a879e326785a7dc3cce67e",
+      "issue": "2026-01",
+      "title": "“Hello World”程序的工作原理：从编译到执行"
+    },
+    {
+      "id": "https://vonng.com/db/claude-code-intro/",
+      "issue": "2026-01",
+      "title": "Claude Code 免翻上手教程，以及改用 GLM 指南"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493604&idx=1&sn=17de7c72a88ba674fbe294e31bbccded",
+      "issue": "2026-01",
+      "title": "TraceView被淘汰的安卓性能优化神器"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDE0MjA2OQ%3D%3D&mid=2650423216&idx=1&sn=cdc67f2bbb1b71f2941d0b6d4a987eb4",
+      "issue": "2026-01",
+      "title": "make things happen"
+    },
+    {
+      "id": "https://zhuanlan.zhihu.com/p/1992900930669127264",
+      "issue": "2026-01",
+      "title": "LPC2025-Android MC主题"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/pa1vGPIJ_ruK8a2vaTiztg",
+      "issue": "2026-01",
+      "title": "远程工作半年复盘：爽是真的，代价也是真的"
+    },
+    {
+      "id": "https://blog.langchain.com/how-agents-can-use-filesystems-for-context-engineering/",
+      "issue": "2026-01",
+      "title": "How agents can use filesystems for context engineering"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081730&idx=1&sn=0fe104e8ebd7e1957baf87e4d8258c96",
+      "issue": "2026-01",
+      "title": "perfetto 多 trace 分析方法示例"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484618&idx=1&sn=79a4134af2610a1854ef1a59ff5583b6",
+      "issue": "2026-01",
+      "title": "构建软件的心理表征"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NDA2MjIwOQ%3D%3D&mid=2247488050&idx=1&sn=129f84dc0628eeca2da305bafe7a6a82",
+      "issue": "2026-01",
+      "title": "《蒸汽、钢铁与无限心智》（Steam, Steel, and Infinite Minds）"
+    }
+  ]
 }
