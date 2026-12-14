@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "status": "quality_accepted_default",
+  "version": "2026-12-14",
+  "reference_release": "2026-01-r3",
+  "reference_epub_sha256": "e9f11e3635dca7d9e58d540107b853910b1816cc22599e631ded2bdc17562aaa",
+  "theme": {
+    "path": "tools/epub/theme/book.css",
+    "sha256": "e67c88eccd63c2aa4d11fd9ebe19b600a4d4286142c67d1184127b2f397b135a"
+  },
+  "fonts": [
+    {
+      "file": "NotoSansCJK-Regular.ttc",
+      "face": 2,
+      "version": "Version 2.004-H1;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "source": "https://github.com/notofonts/noto-cjk/tree/main/Sans",
+      "original": "3e7e5afaac2c6d872592d76abedac03a51c6f0fc42d11e311ff2816a6c368afe",
+      "fontTools": "4.61.1",
+      "weight": 400,
+      "license": "NotoSansCJK-OFL.txt"
+    },
+    {
+      "file": "NotoSansCJK-Regular.ttc",
+      "face": 2,
+      "version": "Version 2.004-H1;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "source": "https://github.com/notofonts/noto-cjk/tree/main/Sans",
+      "original": "3e7e5afaac2c6d872592d76abedac03a51c6f0fc42d11e311ff2816a6c368afe",
+      "fontTools": "4.61.1",
+      "weight": 700,
+      "license": "NotoSansCJK-OFL.txt"
+    },
+    {
+      "file": "JetBrainsMono-Regular.ttf",
+      "face": 0,
+      "version": "Version 2.211",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "original": "b6b1ff4ddefe36d7f2a6174e1d001cab374e594519ee9049af028d577b64c5f5",
+      "fontTools": "4.61.1",
+      "weight": 400,
+      "license": "JetBrainsMono-OFL.txt"
+    },
+    {
+      "file": "JetBrainsMono-Bold.ttf",
+      "face": 0,
+      "version": "Version 2.211",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "original": "a2349098b9e45419e7bf0e2958d6c4937a049dded37387b08be725be4c7615f3",
+      "fontTools": "4.61.1",
+      "weight": 700,
+      "license": "JetBrainsMono-OFL.txt"
+    }
+  ],
+  "font_licenses": "tools/epub/licenses/",
+  "font_subset_rule": "Rebuild static 400/700 faces from pinned OFL sources for every issue text set; never reuse the January subsets.",
+  "versions": {
+    "lxml": "6.0.2",
+    "Pillow": "12.1.1",
+    "fonttools": "4.61.1",
+    "markdown-it-py": "4.0.0",
+    "playwright": "1.58.0"
+  },
+  "reader_versions": {
+    "Calibre": "9.14",
+    "Chromium": "145.0.7632.6",
+    "Python": "3.14.3"
+  },
+  "standard_validation": {
+    "tool": "EPUBCheck",
+    "version": "5.4.0",
+    "required": true,
+    "official_zip_sha256": "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c",
+    "regression_tests": 13
+  },
+  "viewport_tests": [
+    "phone 360x780,16px",
+    "wide 900x1060,18px",
+    "night 360x780,23px"
+  ],
+  "scope": "Style, licensing, font generation, actual-reader evidence and validation contract are reusable. issue.py, boundaries, captions, editorial notes and first-issue assertions remain January-specific.",
+  "limits": [
+    "Narrow screens can visually wrap long code identifiers.",
+    "Code copying must preserve interior whitespace; observed final-LF selection omission is recorded separately.",
+    "Native WeChat Reader and OS clipboard were not tested."
+  ],
+  "source_manifest_rule": "Pin the input release manifest separately from the mutable current publication manifest; test rebuild after revision changes."
+}

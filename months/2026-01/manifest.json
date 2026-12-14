@@ -1,12 +1,12 @@
 {
   "issue": "2026-01",
-  "revision": "r2",
+  "revision": "r3",
   "title": "Gracker文章精选-2026-第一期",
   "article_count": 35,
   "english_full_translations": 8,
   "original_image_files": 135,
-  "epub_sha256": "d310534dceb4f5fb00c3afba839a3d4d31d77163bdc28ca10620bf5f5ba76d5e",
-  "release_url": "https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r2",
+  "epub_sha256": "e9f11e3635dca7d9e58d540107b853910b1816cc22599e631ded2bdc17562aaa",
+  "release_url": "https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r3",
   "articles": [
     {
       "directory": "articles/aae7dfff11fb85bf0",
@@ -363,5 +363,12 @@
       "canonical_url": "https://notes.andymatuschak.org/About_these_notes",
       "lane": "Cubox"
     }
-  ]
+  ],
+  "layout_profile": "../../docs/epub-layout-profile.json",
+  "epubcheck": {
+    "version": "5.4.0",
+    "errors": 0,
+    "warnings": 0
+  },
+  "native_wechat_reader_tested": false
 }
