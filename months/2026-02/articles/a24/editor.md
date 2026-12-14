@@ -1,0 +1,1 @@
+本书编者注（AI 辅助）：embedding 泛指引擎与宿主的适配。通用 C Embedder API 的函数定义和示意图不能证明 OHOS 实际调用了 FlutterEngineRun。文中的 OHOSShellHolder 属于 OHOS 专用的 platform shell，Android 的 FlutterJNI 走另一条路径。支持 POSIX 也不保证能运行任意 Linux 二进制文件，还要看 ABI、运行库和加载器。

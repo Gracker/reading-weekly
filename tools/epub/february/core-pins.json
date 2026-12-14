@@ -1,0 +1,66 @@
+{
+  "source_commit": "1ca29169746b5cf2dbbd7b32ac2cc2173e35e145",
+  "scope": "approved first-issue shared runtime and layout profile; second-issue rules are independent",
+  "files": [
+    {
+      "path": "tools/epub/boundaries.json",
+      "sha256": "47ceb3f65f6e536e8cee03da9ea11a30a7239723c4a8e064fdc89eb0b88650f8"
+    },
+    {
+      "path": "tools/epub/build.py",
+      "sha256": "46a9b844cee3522d77d8099ad1c55508310d1f9249a93ad8f69a92e5f1ffe1d9"
+    },
+    {
+      "path": "tools/epub/captions.json",
+      "sha256": "cfd61e2c851deb584b63bcff53dd10a3ee316633097338937138b3eee9308e71"
+    },
+    {
+      "path": "tools/epub/check.py",
+      "sha256": "d82d9ec42a6b179ecf4c19704c1f98e3f889f081cbb13d68507128ef9c4a92ef"
+    },
+    {
+      "path": "tools/epub/editor.json",
+      "sha256": "521f77f9965d298966ffb7468c3c289f18a7060984be5b8d9b3e215aea9fa1ce"
+    },
+    {
+      "path": "tools/epub/issue.py",
+      "sha256": "efc9a8c338509145c815aae8bec168aa30a249d27b2b857d0b46989a81df2df9"
+    },
+    {
+      "path": "tools/epub/layout.js",
+      "sha256": "c519fc6a8ef132946f2955d3ad67adbb5793303d5d941ce00ce71b0467893654"
+    },
+    {
+      "path": "tools/epub/licenses/JetBrainsMono-OFL.txt",
+      "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697"
+    },
+    {
+      "path": "tools/epub/licenses/NotoSansCJK-OFL.txt",
+      "sha256": "ff4f1604f485ad7bb4aa77620c8d759160a54e9f516af57a4e1338b82a3afdfe"
+    },
+    {
+      "path": "tools/epub/render.py",
+      "sha256": "3ee6a512ab9a334c9d631945dd01e2cd007bcc81b9b76c63eddcec7886668455"
+    },
+    {
+      "path": "tools/epub/run.py",
+      "sha256": "6c59ed6e68a36276c2866bb66cc06dd41c5959762499eeaa11bc737fa028d2c6"
+    },
+    {
+      "path": "tools/epub/theme/book.css",
+      "sha256": "e67c88eccd63c2aa4d11fd9ebe19b600a4d4286142c67d1184127b2f397b135a"
+    },
+    {
+      "path": "tools/epub/typefaces.py",
+      "sha256": "d6f02d62e67c85e4027e2f86bbd15a4323d08ff596182d7226a702f4ef88d07c"
+    },
+    {
+      "path": "docs/epub-layout-profile.json",
+      "sha256": "c1b86dd936ad8cac756524fbde319ce15bbb7a9806b52a11c45ec69c75c5b842"
+    },
+    {
+      "path": "docs/epub-quality-gate.md",
+      "sha256": "4824c549258c955ff5c09e2953b554839fe58b3b432dbd2614fec20958954de3"
+    }
+  ]
+}

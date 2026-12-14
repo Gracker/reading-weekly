@@ -9,3 +9,4 @@
 ## 已发布
 
 - [Gracker文章精选-2026-第一期](months/2026-01/) · [EPUB 排版修订 r3](https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r3)
+- [Gracker文章精选-2026-第二期](months/2026-02/) · [EPUB](https://github.com/Gracker/reading-weekly/releases/tag/2026-02)

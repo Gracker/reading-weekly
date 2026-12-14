@@ -1,0 +1,54 @@
+/* Issue-specific adaptations. Keep the pinned shared theme byte-for-byte. */
+pre .fill { font-size: .01em; }
+.foot p { display: flex; align-items: flex-start; }
+.foot .back { display: inline-block; flex: none; white-space: nowrap; margin-right: .7em; }
+.foot .back + a { min-width: 0; }
+.supplement .label { margin-top: .3em; }
+@media (max-width: 42em) {
+  .compare td[data-column] { padding-left: 0; text-indent: 0; }
+  .compare td[data-column]::before { min-width: 0; margin-right: .65em; }
+}
+@media (min-width: 42.01em) {
+  .compare th:first-child { width: auto; }
+}
+
+/* A04 Kotlin. Keep the literal spaces selectable in a separate inline box.
+   One soft wrap is half of a four-space level. Other readers keep the shared layout. */
+@supports (--spaces: 0) {
+  @media (max-width: 42em) {
+    pre.kotlin { padding-left: .30em; padding-right: .30em; }
+  }
+  pre.kotlin .line {
+    --step: .18em;
+    --lead: calc(var(--spaces, 0) * var(--step));
+    padding-left: 0;
+    text-indent: 0;
+  }
+  pre.kotlin .line[data-spaces="4"]  { --spaces: 4; }
+  pre.kotlin .line[data-spaces="8"]  { --spaces: 8; }
+  pre.kotlin .line[data-spaces="12"] { --spaces: 12; }
+  pre.kotlin .line[data-spaces="16"] { --spaces: 16; }
+  pre.kotlin .line[data-spaces="20"] { --spaces: 20; }
+  pre.kotlin .line[data-spaces="24"] { --spaces: 24; }
+  pre.kotlin .line[data-spaces="28"] { --spaces: 28; }
+  pre.kotlin .indent, pre.kotlin .statement {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+  }
+  pre.kotlin .indent {
+    width: var(--lead);
+    white-space: pre;
+    letter-spacing: calc(var(--step) - 1ch);
+  }
+  pre.kotlin .statement {
+    width: calc(100% - var(--lead));
+    padding-left: calc(2 * var(--step));
+    text-indent: calc(-2 * var(--step));
+  }
+  @media (min-width: 42.01em) {
+    pre.kotlin .line { --step: 1ch; }
+  }
+}
+
+[data-source-id="a69"] #original .keycap { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", emoji; }

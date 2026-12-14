@@ -1,0 +1,1 @@
+本书编者注（AI 辅助）：fixed-buffer 图只示意数据流。注册缓冲区并未配置网卡（NIC）接收队列，不能照图调用 Linux 6.15 的 ZC Rx API。正文说从满束队列取满束，图中 Get Full Sheaf 却指向 Empty Queue，两者冲突。每个 2 MiB 的 cluster 有 512 槽，前提是每页 4 KiB；每槽 8 字节时表才占 4 KiB。rseq 控制区按线程登记，用来访问 per-CPU 数据，并非所有线程共用一块控制区。
