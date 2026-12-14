@@ -1,0 +1,1 @@
+本篇采用 vercel-labs/agent-browser 在 2026 年 1 月 13 日提交的 README，版本为 [6eafe509526ca54fa0dc22297f32c949b639ed2e](https://github.com/vercel-labs/agent-browser/blob/6eafe509526ca54fa0dc22297f32c949b639ed2e/README.md)。日期指这次提交。

@@ -5,3 +5,7 @@
 今年已有的成稿按月补，放在 `months/`。每周新的一期放在 `issues/`。
 
 私人记录不会出现在这个仓库。
+
+## 已发布
+
+- [Gracker文章精选-2026-第一期](months/2026-01/) · [EPUB 修订版](https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r2)

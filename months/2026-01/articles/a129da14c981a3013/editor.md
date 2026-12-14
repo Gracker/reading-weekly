@@ -1,0 +1,1 @@
+微信原例写作 returnfalse 和 returntrue，同作者同日的 CSDN 版本写作 return false 和 return true。这里照录微信版。作者未注明实验所用的 ROM 版本。

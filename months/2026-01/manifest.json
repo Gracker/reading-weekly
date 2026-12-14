@@ -1,0 +1,367 @@
+{
+  "issue": "2026-01",
+  "revision": "r2",
+  "title": "Gracker文章精选-2026-第一期",
+  "article_count": 35,
+  "english_full_translations": 8,
+  "original_image_files": 135,
+  "epub_sha256": "d310534dceb4f5fb00c3afba839a3d4d31d77163bdc28ca10620bf5f5ba76d5e",
+  "release_url": "https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r2",
+  "articles": [
+    {
+      "directory": "articles/aae7dfff11fb85bf0",
+      "category": "技术",
+      "title": "“Hello World”程序的工作原理：从编译到执行",
+      "author": "半栈半言",
+      "published": "2026-01-15",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NzY4OTEzMA%3D%3D&mid=2247488829&idx=1&sn=07f30eb753a879e326785a7dc3cce67e",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NzY4OTEzMA%3D%3D&mid=2247488829&idx=1&sn=07f30eb753a879e326785a7dc3cce67e",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a641392aef3c08a19",
+      "category": "技术",
+      "title": "Luban 2：简洁高效的Android图片压缩库",
+      "author": "郑梓斌",
+      "published": "2026-01-07",
+      "input_url": "https://juejin.cn/post/7592241336290033715",
+      "canonical_url": "https://juejin.cn/post/7592241336290033715",
+      "lane": "技术文章"
+    },
+    {
+      "directory": "articles/a984f130458277c7e",
+      "category": "技术",
+      "title": "性能优化提效：App冷启动优化测试干货分享（一）",
+      "author": "千里马",
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg%3D%3D&mid=2247493306&idx=1&sn=46cab1550029a92ad4df67270aab7a64",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg%3D%3D&mid=2247493306&idx=1&sn=46cab1550029a92ad4df67270aab7a64",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ab7d8252a08342ee5",
+      "category": "技术",
+      "title": "TraceView被淘汰的安卓性能优化神器",
+      "author": "未知（微信公众号）",
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493604&idx=1&sn=17de7c72a88ba674fbe294e31bbccded",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493604&idx=1&sn=17de7c72a88ba674fbe294e31bbccded",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a129da14c981a3013",
+      "category": "技术",
+      "title": "ANR高级经验分享：No Focused类型ANR详细步骤",
+      "author": "千里马",
+      "published": "2026-01-27",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493619&idx=1&sn=ee730077667c2927ed76d5bc0c246f6f",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493619&idx=1&sn=ee730077667c2927ed76d5bc0c246f6f",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a03304e7549cfd4e8",
+      "category": "技术",
+      "title": "Android  shader cache 进一步优化",
+      "author": "haha视界（公众号）",
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081720&idx=1&sn=78f3750467f4d1b68f68315c0526189f",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081720&idx=1&sn=78f3750467f4d1b68f68315c0526189f",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2c867ca508c0b099",
+      "category": "技术",
+      "title": "CPU 性能和Cache Line | plantegg",
+      "author": "plantegg",
+      "published": "2021-05-16",
+      "input_url": "https://plantegg.github.io/2021/05/16/CPU_Cache_Line%E5%92%8C%E6%80%A7%E8%83%BD",
+      "canonical_url": "https://plantegg.github.io/2021/05/16/CPU_Cache_Line%E5%92%8C%E6%80%A7%E8%83%BD",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/aaddbff3c9a4653eb",
+      "category": "技术",
+      "title": "构建软件的心理表征",
+      "author": "赵俊民",
+      "published": "2026-01-16",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484618&idx=1&sn=79a4134af2610a1854ef1a59ff5583b6",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484618&idx=1&sn=79a4134af2610a1854ef1a59ff5583b6",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/aa790971b8fe987dc",
+      "category": "论文与会议",
+      "title": "一篇OSDI2025性能优化论文",
+      "author": "思想工匠",
+      "published": "2026-01-10",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484591&idx=1&sn=8a5805d788f9872a1633ad79e69e01fc",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484591&idx=1&sn=8a5805d788f9872a1633ad79e69e01fc",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ac9a8af456d89c413",
+      "category": "论文与会议",
+      "title": "LPC2025-Android MC主题",
+      "author": "赵俊民",
+      "published": "2026-01-10",
+      "input_url": "https://zhuanlan.zhihu.com/p/1992900930669127264",
+      "canonical_url": "https://zhuanlan.zhihu.com/p/1992900930669127264",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a6c790a16de0afd2b",
+      "category": "AI",
+      "title": "Demystifying evals for AI agents",
+      "author": [
+        "Mikaela Grace",
+        "Jeremy Hadfield",
+        "Rodrigo Olivares",
+        "Jiri De Jonghe"
+      ],
+      "published": "2026-01-09",
+      "input_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "canonical_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ab9de762f7634dbb8",
+      "category": "AI",
+      "title": "How agents can use filesystems for context engineering",
+      "author": "Nick Huang（LangChain）",
+      "published": "2025-11-21",
+      "input_url": "https://blog.langchain.com/how-agents-can-use-filesystems-for-context-engineering/",
+      "canonical_url": "https://blog.langchain.com/how-agents-can-use-filesystems-for-context-engineering/",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a3a51db0b307d1fa4",
+      "category": "AI",
+      "title": "扩展长时间运行的自主编码能力",
+      "author": "Wilson Lin",
+      "published": "2026-01-14",
+      "input_url": "https://cursor.com/cn/blog/scaling-agents",
+      "canonical_url": "https://cursor.com/cn/blog/scaling-agents",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2009131298250428",
+      "category": "AI",
+      "title": "The Complete Guide to Building Agents with the Claude Agent SDK",
+      "author": "Nader Dabit",
+      "published": null,
+      "input_url": "https://x.com/dabit3/status/2009131298250428923",
+      "canonical_url": "https://x.com/dabit3/status/2009131298250428923",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a401c6af5b51d16a5",
+      "category": "AI",
+      "title": "GitHub - vercel-labs/agent-browser: Browser automation CLI for AI agents",
+      "author": "vercel-labs",
+      "published": "2026-01-13",
+      "input_url": "https://github.com/vercel-labs/agent-browser",
+      "canonical_url": "https://github.com/vercel-labs/agent-browser",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ab548034416697268",
+      "category": "AI",
+      "title": "Welcome to the Machine, a guide to building infra software for AI agents",
+      "author": "Ed Huang",
+      "published": "2025-12-22",
+      "input_url": "https://me.0xffff.me/welcome_to_the_machine.html",
+      "canonical_url": "https://me.0xffff.me/welcome_to_the_machine.html",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a03316c15d30e982b",
+      "category": "AI",
+      "title": "深度解析：Claude Code Cowork",
+      "author": "lencx",
+      "published": "2026-01-13",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzIzNjE2NTI3NQ==&mid=2247491350&idx=1&sn=dd3046300378c493810b246656ef33cb",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzIzNjE2NTI3NQ==&mid=2247491350&idx=1&sn=dd3046300378c493810b246656ef33cb",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ae5a3922fd28b626a",
+      "category": "AI",
+      "title": "如何使用 Claude Code 的每个功能",
+      "author": "DD",
+      "published": "2025-11-07",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzAxODcyNjEzNQ%3D%3D&mid=2247584779&idx=1&sn=6cdcaf5a2f0d482d7dc2cf84dbe43383",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzAxODcyNjEzNQ%3D%3D&mid=2247584779&idx=1&sn=6cdcaf5a2f0d482d7dc2cf84dbe43383",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ab9a9f5277c148ceb",
+      "category": "AI",
+      "title": "Claude Code 2.1 发布：一口气更新了80多个功能特性",
+      "author": null,
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247487828&idx=1&sn=034951b9b8e19a685149754b8d3c21cb",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247487828&idx=1&sn=034951b9b8e19a685149754b8d3c21cb",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a6dbd1058a3a3f948",
+      "category": "AI",
+      "title": "这两天重度使用 opencode 后引发的一些关于 agent 的感想",
+      "author": null,
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3MjI4Njk0Ng%3D%3D&mid=2247484638&idx=1&sn=3c7b54613484607418bc8758b4468c22",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3MjI4Njk0Ng%3D%3D&mid=2247484638&idx=1&sn=3c7b54613484607418bc8758b4468c22",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a7e2a66d2f3d145c2",
+      "category": "AI",
+      "title": "一个好的开发可能用不好 AI",
+      "author": "RockByte",
+      "published": "2026-01-30",
+      "input_url": "https://juejin.cn/post/7600665529112150016",
+      "canonical_url": "https://juejin.cn/post/7600665529112150016",
+      "lane": "技术文章"
+    },
+    {
+      "directory": "articles/ab5ce1f10bb62df38",
+      "category": "AI",
+      "title": "Promoting AI agents",
+      "author": "David Heinemeier Hansson",
+      "published": "2026-01-07",
+      "input_url": "https://world.hey.com/dhh/promoting-ai-agents-3ee04945",
+      "canonical_url": "https://world.hey.com/dhh/promoting-ai-agents-3ee04945",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a7e7865db4183d455",
+      "category": "AI",
+      "title": "2026 AI First 系列（一）：从助手到智能体——代理工程时代的到来",
+      "author": "wquguru",
+      "published": null,
+      "input_url": "https://youmind.com/s/Q8qqsFCOAdt2sU",
+      "canonical_url": "https://youmind.com/s/Q8qqsFCOAdt2sU",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a0c90ba8a897659d1",
+      "category": "AI",
+      "title": "Sam Altman 与开发者的一小时：GPT-5 搞砸了、招聘放缓、以及 2026 年最担心的事",
+      "author": "宝玉 AI（公众号）",
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247492537&idx=1&sn=6d7033b1f9d94c9b77977840e039d4c1",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247492537&idx=1&sn=6d7033b1f9d94c9b77977840e039d4c1",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/ad506391739896f84",
+      "category": "AI",
+      "title": "技术简报（2026第二期英文）",
+      "author": "思想工匠",
+      "published": "2026-01-28",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484726&idx=1&sn=a67ec8e237cc96e9c63cb38b0c69b5d3",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484726&idx=1&sn=a67ec8e237cc96e9c63cb38b0c69b5d3",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/aef743491fe7034f1",
+      "category": "AI",
+      "title": "AI系统工程技术简报（2026第一期）",
+      "author": "思想工匠",
+      "published": "2026-01-16",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484622&idx=1&sn=d62151ff929bf9393fdb1c9ad151bc96",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484622&idx=1&sn=d62151ff929bf9393fdb1c9ad151bc96",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/afc58c021dd40a285",
+      "category": "工程与职业",
+      "title": "翻译：代码日趋廉价，软件依然昂贵",
+      "author": "宝玉（译）；Chris Gregori（原作者）",
+      "published": "2026-01-14T00:14:04.381000+00:00",
+      "input_url": "https://x.com/dotey/status/2011230297283584136",
+      "canonical_url": "https://x.com/dotey/status/2011230297283584136",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/aa81dd79558c62cc9",
+      "category": "工程与职业",
+      "title": "给还在大厂工作的朋友 21 条忠告",
+      "author": "池建强",
+      "published": "2026-01-08",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ2MDIyMA%3D%3D&mid=2650733455&idx=1&sn=0edab895d6a36449b8ce5df323d1578b",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ2MDIyMA%3D%3D&mid=2650733455&idx=1&sn=0edab895d6a36449b8ce5df323d1578b",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2b1f00060a778dd7",
+      "category": "工程与职业",
+      "title": "在国内，做技术的人为啥很难坐稳领导岗位？",
+      "author": null,
+      "published": null,
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484539&idx=1&sn=b64dba08f19d4b8585b8bda1190d5ed2",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484539&idx=1&sn=b64dba08f19d4b8585b8bda1190d5ed2",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2406c2c8ccd3143b",
+      "category": "工程与职业",
+      "title": "make things happen",
+      "author": null,
+      "published": "2024-02-01",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzAxNDE0MjA2OQ%3D%3D&mid=2650423216&idx=1&sn=cdc67f2bbb1b71f2941d0b6d4a987eb4",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzAxNDE0MjA2OQ%3D%3D&mid=2650423216&idx=1&sn=cdc67f2bbb1b71f2941d0b6d4a987eb4",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2a0704b846a0c8ad",
+      "category": "工程与职业",
+      "title": "谈一下宏大叙事能力",
+      "author": "赵俊民",
+      "published": "2026-01-05",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484553&idx=1&sn=56ef5321e089c8d4b9b0a2c060fd267f",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484553&idx=1&sn=56ef5321e089c8d4b9b0a2c060fd267f",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/adc9c9854ce2f81be",
+      "category": "工程与职业",
+      "title": "远程工作半年复盘：爽是真的，代价也是真的",
+      "author": "混口饭吃卓富贵",
+      "published": "2026-01-14",
+      "input_url": "https://mp.weixin.qq.com/s/pa1vGPIJ_ruK8a2vaTiztg",
+      "canonical_url": "https://mp.weixin.qq.com/s/pa1vGPIJ_ruK8a2vaTiztg",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a2049fe367db94d14",
+      "category": "工程与职业",
+      "title": "2025：生活是个缓慢受锤的过程",
+      "author": "芦半山个人",
+      "published": "2026-01-01",
+      "input_url": "https://mp.weixin.qq.com/s?__biz=MzI4NTk1NzYwNg%3D%3D&mid=2247484025&idx=1&sn=1895ff780a6e169eb56b8be7cb81abea",
+      "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzI4NTk1NzYwNg%3D%3D&mid=2247484025&idx=1&sn=1895ff780a6e169eb56b8be7cb81abea",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a47e9ab5ca52cba18",
+      "category": "笔记与知识管理",
+      "title": "How I use Obsidian",
+      "author": "Steph Ango",
+      "published": null,
+      "input_url": "https://stephango.com/vault",
+      "canonical_url": "https://stephango.com/vault",
+      "lane": "Cubox"
+    },
+    {
+      "directory": "articles/a07f1314638df84b5",
+      "category": "笔记与知识管理",
+      "title": "About these notes",
+      "author": "Andy Matuschak",
+      "published": null,
+      "input_url": "https://notes.andymatuschak.org/About_these_notes",
+      "canonical_url": "https://notes.andymatuschak.org/About_these_notes",
+      "lane": "Cubox"
+    }
+  ]
+}

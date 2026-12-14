@@ -1,214 +1,232 @@
-# 2026-01
+# Gracker文章精选-2026-第一期
 
-这一期是 2026 年 1 月可以公开的成稿。两篇来源还不完整，没有放进来。一篇图里的细字没有读全，正文已收入。
+修订版 r2。收录 35 篇，按内容类型分章；8 篇英文原文附全文中译，135 个原图文件保留在对应位置。篇首中文总结均不超过 100 字。
 
-## 1. 聊聊2026年Android开发会是什么样
+[下载 EPUB](https://github.com/Gracker/reading-weekly/releases/tag/2026-01-r2)
 
-作者结合近两年变化预测 2026 年 Android 趋势：端侧大模型与 Studio AI 助手、KMP 和 Flutter 跨平台、鸿蒙 NEXT 带来的双生态维护，以及隐私、性能与架构演进，并给出技术储备建议。
-陆业聪 · 2026-01-01 · 技术文章
-https://juejin.cn/post/7589903499599347766
+## 本次修订
 
-## 2. How I use Obsidian
+重新核对来源、译文、原图和公开范围，撤下关键材料无法恢复或本期未确认可公开的篇目。一篇所收版本发表于三月、却被标为一月存档的稿件暂缓归期。
 
-Steph Ango 介绍自己的 Obsidian 工作流：少用文件夹，以链接、属性和模板组织笔记，再通过分层回顾与随机重访整理想法。
-Steph Ango · Cubox
-https://stephango.com/vault
+冷启动测试稿保留原作者脚本，篇前列出次数参数和配置开关的实现缺陷，不将其作为已验证可直接使用的工具。技术简报中的补充中译已单独标明编者归属。作者正文和代码不作风格改写。
 
-## 3. 翻译：代码日趋廉价，软件依然昂贵
+## 技术
 
-Chris Gregori 讨论 AI 编码如何催生个人与一次性软件，并分析维护、边界条件、架构和产品分发仍需付出的成本。
-宝玉（译）；Chris Gregori（原作者） · 2026-01-14T00:14:04.381000+00:00 · Cubox
-https://x.com/dotey/status/2011230297283584136
+### [“Hello World”程序的工作原理：从编译到执行](articles/aae7dfff11fb85bf0/)
+半栈科学沿着 Hello World 程序介绍编译的四个阶段，以及命令输入后代码和数据在磁盘、内存、处理器与显示设备间的流动。
 
-## 4. 2025 年终醒悟，AI 让我误以为自己很强，未来程序员的转型之路
+半栈半言 · 2026-01-15 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NzY4OTEzMA%3D%3D&mid=2247488829&idx=1&sn=07f30eb753a879e326785a7dc3cce67e
 
-作者复盘一年用 AI 写代码的体验：五分钟做出动画带来的能力错觉、技能退化的焦虑，以及转向用 CLAUDE.md、工程文档和 skills 约束 AI 产出、靠规划确认来控制代码质量的工作流。
-恋猫de小郭 · 2025-12-26 · 技术文章
-https://juejin.cn/post/7587845752681807935
-
-## 5. Promoting AI agents
-
-DHH 根据实际编程经历，讨论智能体如何借助终端、测试和工具参与开发，以及人工审阅、代码质量和适用场景带来的限制。
-David Heinemeier Hansson · 2026-01-07 · Cubox
-https://world.hey.com/dhh/promoting-ai-agents-3ee04945
-
-## 6. 使用Perfetto进行流畅度分析
-
-从采集 Trace、阅读 CPU 与线程轨道入手，介绍 Perfetto 的标记、VSync 与 Buffer 分析、自定义埋点和日志联查，附采集脚本及配置。
-zhangxingchao · 2025-03-23T15:18:23.000Z · Cubox
-https://juejin.cn/post/7484456544223920180
-
-## 7. 10万人都在用的 top10 skills，我帮你试了
-
-作者把 skills.sh 安装量最高的 10 个 Claude Skills 全部装上实测，逐个说明用途、实际效果和值不值得装，并附安装命令与选择 Skills 的建议。
-程序员码歌 · 2026-02-10 · 技术文章
-https://juejin.cn/post/7604757482005053503
-
-## 8. Android17 为什么重写 MessageQueue
-
-介绍 Android 17 用无锁的 DeliQueue 替换 synchronized 保护的 MessageQueue：老架构的锁竞争问题，Treiber 栈加最小堆的新实现，以及对反射私有字段的 App 的影响。
-黄林晴 · 2026-03-03 · 技术文章
-https://juejin.cn/post/7612812060795093002
-
-## 9. Claude Code 2.1 发布：一口气更新了80多个功能特性
-
-介绍 Claude Code 2.1 的 Skills 热重载、语言设置、自动续写、MCP 动态工具更新和 Vim 操作，并给出配置、升级方法及日志泄露检查建议。
-Cubox
-https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247487828&idx=1&sn=034951b9b8e19a685149754b8d3c21cb
-
-## 10. Demystifying evals for AI agents
-
-Anthropic 说明如何评估 AI 智能体：定义任务与成功标准，组合代码、模型和人工评分，核验真实结果，并用重复试验、执行记录和持续维护提高评测可信度。
-Mikaela Grace、Jeremy Hadfield、Rodrigo Olivares、Jiri De Jonghe · 2026-01-09 · Cubox
-https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
-
-## 11. 一个好的开发可能用不好 AI
-
-作者借 Addy Osmani 的 spec 写作指南讨论好的开发为什么反而用不好 AI：AI 像实习生，开发者要当好经理，写清目标、边界和验收标准，并在代码所有权上保持动手。
-RockByte · 2026-01-30 · 技术文章
-https://juejin.cn/post/7600665529112150016
-
-## 12. 2026年了，Android开发该如何调试布局
-
-对比 iOS 的 Lookin，介绍新版 Android Studio 的 Layout Inspector：元素定位、3D 视角和隐藏元素，以及开源工具 AYA 查看绝对位置、抓取任意 App 布局的优势。
-锅拌饭 · 2026-01-19 · 技术文章
-https://juejin.cn/post/7596710680897863686
-
-## 13. Sam Altman 与开发者的一小时：GPT-5 搞砸了、招聘放缓、以及 2026 年最担心的事
-
-整理 Sam Altman 在开发者 Town Hall 的 23 个问答，涵盖编码成本、Agent 的任务验证与权限风险、模型取舍、创业分发及招聘变化。
-宝玉 AI（公众号） · Cubox
-https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247492537&idx=1&sn=6d7033b1f9d94c9b77977840e039d4c1
-
-## 14. Luban 2：简洁高效的Android图片压缩库
-
+### [Luban 2：简洁高效的Android图片压缩库](articles/a641392aef3c08a19/)
 介绍 Luban 的 Kotlin 重构版 Luban 2：仿微信朋友圈的图片压缩策略，按分辨率分档决定目标尺寸与压缩质量，附与微信的对比数据和 DSL、扩展函数、Java 三种调用方式。
+
 郑梓斌 · 2026-01-07 · 技术文章
 https://juejin.cn/post/7592241336290033715
 
-## 15. 一篇OSDI2025性能优化论文
+### [性能优化提效：App冷启动优化测试干货分享（一）](articles/a984f130458277c7e/)
+千里马介绍用 logcat、am start -W 与高速摄像测量冷启动，并附批量测试脚本原例；脚本的参数与配置缺陷见篇前编注。
 
-介绍 OSDI 2025 的串行性能优化研究，围绕移除、替换与重排三项原则展示批处理、缓存等方法，并提及用于提供优化建议的 SysGPT。
-Cubox
-https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484591&idx=1&sn=8a5805d788f9872a1633ad79e69e01fc
-
-## 16. Android 17 有什么需要适配的？2026 Android 禁止侧载又是什么？
-
-梳理 Android 17 适配文档里值得提前关注的变更：明文流量、隐式 URI 授权、后台音频、DeliQueue、loopback 权限、证书透明度、大屏限制，并讨论开发者认证对侧载的影响。
-恋猫de小郭 · 2026-02-25 · 技术文章
-https://juejin.cn/post/7610233341305389099
-
-## 17. 2026 AI First 系列（一）：从助手到智能体——代理工程时代的到来
-
-介绍智能体的工具调用、工作流与自主决策分工，以及通过场景测试、运行追踪和评估持续改进系统的方法。
-wquguru
-https://youmind.com/s/Q8qqsFCOAdt2sU
-
-## 18. 什么 AI 写 Android 最好用？官方做了一个基准测试排名
-
-解读谷歌 Android Bench 评测大模型写 Android 代码的机制：Docker 隔离、过滤测试文件、fail_to_pass、抗 flaky 重试等，以及 Gemini 3.1 Pro 领先结论的局限。
-恋猫de小郭 · 2026-03-09 · 技术文章
-https://juejin.cn/post/7614897667961143347
-
-## 19. Android Studio Panda 1 正式版来了：JDK 终于不用手动配了，内存泄漏也有原生方案了
-
-介绍 Android Studio Panda 1 稳定版的主要更新：Gradle 自动检测下载 JDK、LeakCanary 分析接入 Profiler、Gemini 建项目升依赖修崩溃、Compose 预览截图测试等。
-黄林晴 · 2026-02-11 · 技术文章
-https://juejin.cn/post/7605097326727266350
-
-## 20. 在国内，做技术的人为啥很难坐稳领导岗位？
-
-从技术人员转向管理的经历出发，讨论岗位竞争、精力分配和处理不确定性的难点，并提出关注业务价值、整体方向与团队成长的建议。
-
-https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484539&idx=1&sn=b64dba08f19d4b8585b8bda1190d5ed2
-
-## 21. 这两天重度使用 opencode 后引发的一些关于 agent 的感想
-
-作者复盘用 OpenCode 与多模型 Agent 实现 SQL 层的经历，讨论上下文组织、持续执行循环、人工介入界面，以及沙箱和测试环境对工程推进的影响。
-Cubox
-https://mp.weixin.qq.com/s?__biz=MzI3MjI4Njk0Ng%3D%3D&mid=2247484638&idx=1&sn=3c7b54613484607418bc8758b4468c22
-
-## 22. 火爆全网的Skills，看这一篇就够了！
-
-Claude Agent Skills 入门教程：Skill 由元数据、行动指南和资源文件组成，靠渐进式披露节省上下文；讲清与 MCP 的分工，演示 Cursor 和 Claude Code 的安装使用与自建 Skill。
-程序员码歌 · 2026-02-01 · 技术文章
-https://juejin.cn/post/7601077290682286132
-
-## 23. 性能优化提效：App冷启动优化测试干货分享（一）
-
-介绍用 logcat、am start -W 与高速摄像测量冷启动，并提供批量启动、重复采样和统计耗时的脚本及配置示例。
-千里马
+千里马 · 日期未注明 · Cubox
 https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg%3D%3D&mid=2247493306&idx=1&sn=46cab1550029a92ad4df67270aab7a64
 
-## 24. RenderDoc 分析王者荣耀游戏
+### [TraceView被淘汰的安卓性能优化神器](articles/ab7d8252a08342ee5/)
+介绍已废弃的 TraceView 仍可用于方法跟踪：用 Debug 生成 trace，在 Android Studio 查看耗时与火焰图，再用 dmtracedump 导出调用图。
 
-以《王者荣耀》的抓帧画面演示 RenderDoc 操作：查看顶点与管线、定位 Shader 资源、打开源码，并修改着色器观察渲染效果。
-haha视界（公众号） · Cubox
-https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081714&idx=1&sn=a34a6b4dac1ee39f1a137b187e4a98e1
-
-## 25. Android  shader cache 进一步优化
-
-讨论 Android Shader 缓存的细化方向：结合编译与加载耗时、进程和场景选择缓存对象，利用渲染线程空闲时间预编译，并调整容量与淘汰策略。
-haha视界（公众号） · Cubox
-https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081720&idx=1&sn=78f3750467f4d1b68f68315c0526189f
-
-## 26. “Hello World”程序的工作原理：从编译到执行
-
-沿着 Hello World 程序解释预处理、编译、汇编、链接四个阶段，以及命令输入后代码和数据在磁盘、内存、处理器与显示设备间的流动。
-半栈科学
-https://mp.weixin.qq.com/s?__biz=MzI3NzY4OTEzMA%3D%3D&mid=2247488829&idx=1&sn=07f30eb753a879e326785a7dc3cce67e
-
-## 27. Claude Code 免翻上手教程，以及改用 GLM 指南
-
-老冯的 Claude Code 国内使用教程：把 CC 看作驾驶舱、大模型看作发动机，用他的镜像脚本免翻墙安装，再把后端换成 GLM 4.7 以约十分之一成本使用，并演示挂载联网搜索等 MCP 能力。
-Vonng（老冯） · 2026-01-04 · Cubox
-https://vonng.com/db/claude-code-intro/
-
-## 28. TraceView被淘汰的安卓性能优化神器
-
-介绍已废弃的 TraceView 仍有的用处：Debug.startMethodTracing 生成 trace 文件，在 AS Profiler 看方法耗时和火焰图，用 dmtracedump 导出堆栈图辅助源码分析。
-未知（微信公众号） · Cubox
+未知（微信公众号） · 日期未注明 · Cubox
 https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493604&idx=1&sn=17de7c72a88ba674fbe294e31bbccded
 
-## 29. make things happen
+### [ANR高级经验分享：No Focused类型ANR详细步骤](articles/a129da14c981a3013/)
+应用拿到焦点后，窗口可能还没拿到。千里马对照焦点请求和窗口获得焦点的日志，说明怎样排查无焦点窗口导致的 ANR。
 
-围绕人才密度、组织协作成本与业务复杂度，讨论如何通过招聘标准、精简团队、组织解耦和明确战略，让团队持续创造价值。
-2024-02-01
-https://mp.weixin.qq.com/s?__biz=MzAxNDE0MjA2OQ%3D%3D&mid=2650423216&idx=1&sn=cdc67f2bbb1b71f2941d0b6d4a987eb4
+千里马 · 2026-01-27 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247493619&idx=1&sn=ee730077667c2927ed76d5bc0c246f6f
 
-## 30. LPC2025-Android MC主题
+### [Android  shader cache 进一步优化](articles/a03304e7549cfd4e8/)
+讨论 Android Shader 缓存的细化方向：结合编译与加载耗时、进程和场景选择缓存对象，利用渲染线程空闲时间预编译，并调整容量与淘汰策略。
 
-作者记录 LPC2025 Android Microconference 的议题：eBPF 统一 Android 遥测与资源统计、可信虚拟机 ramdump 调试、16KB 页对齐的兼容加载与 ELF 修补，附论文链接。
-未知（知乎专栏作者） · 2026-01-12 · Cubox
+haha视界（公众号） · 日期未注明 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081720&idx=1&sn=78f3750467f4d1b68f68315c0526189f
+
+### [CPU 性能和Cache Line | plantegg](articles/a2c867ca508c0b099/)
+两个线程各写一个变量，为什么还会互相拖慢？plantegg 用实验说明变量共用缓存行时的开销，也比较了按行和按列遍历矩阵的耗时。
+
+plantegg · 2021-05-16 · Cubox
+https://plantegg.github.io/2021/05/16/CPU_Cache_Line%E5%92%8C%E6%80%A7%E8%83%BD
+
+### [构建软件的心理表征](articles/aaddbff3c9a4653eb/)
+将心理表征用于软件理解，梳理架构、概念、流程、空间关系、决策、历史演化、关注点与模式等视角，说明如何借助文字和图像组织知识。
+
+赵俊民 · 2026-01-16 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484618&idx=1&sn=79a4134af2610a1854ef1a59ff5583b6
+
+## 论文与会议
+
+### [一篇OSDI2025性能优化论文](articles/aa790971b8fe987dc/)
+介绍 OSDI 2025 的串行性能优化研究，围绕移除、替换与重排三项原则展示批处理、缓存等方法，并提及用于提供优化建议的 SysGPT。
+
+思想工匠 · 2026-01-10 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484591&idx=1&sn=8a5805d788f9872a1633ad79e69e01fc
+
+### [LPC2025-Android MC主题](articles/ac9a8af456d89c413/)
+作者记录 LPC2025 Android 专场的四组议题：BPF 统计、可信虚拟机转储、16 KB 设备建议及旧 ELF 的兼容加载方案与局限。
+
+赵俊民 · 2026-01-10 · Cubox
 https://zhuanlan.zhihu.com/p/1992900930669127264
 
-## 31. 远程工作半年复盘：爽是真的，代价也是真的
+## AI
 
-作者复盘半年远程工作，介绍早会、任务板和线下碰面的协作方式，也记录省去通勤、旅居办公带来的自由，以及工作边界模糊、同事疏离和运动减少的代价。
-混口饭吃卓富贵 · 2026-01-14 · Cubox
-https://mp.weixin.qq.com/s/pa1vGPIJ_ruK8a2vaTiztg
+### [Demystifying evals for AI agents](articles/a6c790a16de0afd2b/)
+Anthropic 说明如何评估 AI 智能体：定义任务与成功标准，组合代码、模型和人工评分，核验真实结果，并用重复试验、执行记录和持续维护提高评测可信度。
 
-## 32. How agents can use filesystems for context engineering
+Mikaela Grace、Jeremy Hadfield、Rodrigo Olivares、Jiri De Jonghe · 2026-01-09 · Cubox
+https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
 
+### [How agents can use filesystems for context engineering](articles/ab9de762f7634dbb8/)
 LangChain 博客讲文件系统对智能体上下文工程的价值：把大块工具结果卸载到文件，把计划和子智能体的发现写进文件，用 glob 和 grep 找冷门信息，并让智能体更新自己的指令。
+
 Nick Huang（LangChain） · 2025-11-21 · Cubox
 https://blog.langchain.com/how-agents-can-use-filesystems-for-context-engineering/
 
-## 33. perfetto 多 trace 分析方法示例
+### [扩展长时间运行的自主编码能力](articles/a3a51db0b307d1fa4/)
+数百个编码智能体同时改一个项目，怎样避免彼此等锁？Wilson Lin 介绍 Cursor 团队如何拆分规划、执行和评审，并报告了从零开发浏览器和迁移前端框架的实验结果。
 
-示例将同设备同期的两份 trace 合并到 Perfetto，结合 simpleperf 采样、火焰图和 Binder 流向，追查 GraphicBuffer 分配路径。
-haha视界 · 2026-01-31 · Cubox
-https://mp.weixin.qq.com/s?__biz=MzA3MjMwMDIzNg%3D%3D&mid=2649081730&idx=1&sn=0fe104e8ebd7e1957baf87e4d8258c96
+Wilson Lin · 2026-01-14 · Cubox
+https://cursor.com/cn/blog/scaling-agents
 
-## 34. 构建软件的心理表征
+### [The Complete Guide to Building Agents with the Claude Agent SDK](articles/a2009131298250428/)
+Nader Dabit 从代码审查示例介绍 Claude Agent SDK，涵盖工具循环、消息流、结构化输出、权限、子智能体、会话、钩子、MCP 与成本跟踪。
 
-将心理表征用于软件理解，梳理架构、概念、流程、空间关系、决策、历史演化、关注点与模式等视角，说明如何借助文字和图像组织知识。
-赵俊民 · 2026-01-16
-https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484618&idx=1&sn=79a4134af2610a1854ef1a59ff5583b6
+Nader Dabit · 日期未注明 · Cubox
+https://x.com/dabit3/status/2009131298250428923
 
-## 35. 《蒸汽、钢铁与无限心智》（Steam, Steel, and Infinite Minds）
+### [GitHub - vercel-labs/agent-browser: Browser automation CLI for AI agents](articles/a401c6af5b51d16a5/)
+agent-browser 把网页上的可交互元素列成带编号的快照。智能体用编号点击、填表，页面变化后再取快照，还能用独立会话隔开不同任务。
 
-Ivan Zhao 借钢铁、蒸汽机和城市扩张，讨论 AI 对知识工作、组织及经济的影响，指出上下文整合与结果验证是智能体扩大应用的前提。
-懂行（转载与编译） · 2026-01-21 · Cubox
-https://mp.weixin.qq.com/s?__biz=Mzg4NDA2MjIwOQ%3D%3D&mid=2247488050&idx=1&sn=129f84dc0628eeca2da305bafe7a6a82
+vercel-labs · 2026-01-13 · Cubox
+https://github.com/vercel-labs/agent-browser
+
+### [Welcome to the Machine, a guide to building infra software for AI agents](articles/ab548034416697268/)
+Ed Huang 从 TiDB Cloud 上智能体创建数据库的方式谈起，解释为什么短期任务需要熟悉的接口，以及多个任务如何共享底层资源。
+
+Ed Huang · 2025-12-22 · Cubox
+https://me.0xffff.me/welcome_to_the_machine.html
+
+### [深度解析：Claude Code Cowork](articles/a03316c15d30e982b/)
+lencx 从文件整理任务讲起，比较 Cowork、Claude Code 和 Agent SDK 的使用方式，讨论应用如何限制代理对本地文件的访问。
+
+lencx · 2026-01-13 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzIzNjE2NTI3NQ==&mid=2247491350&idx=1&sn=dd3046300378c493810b246656ef33cb
+
+### [如何使用 Claude Code 的每个功能](articles/ae5a3922fd28b626a/)
+Shrivu Shankar 介绍了怎样给 Claude Code 写项目说明、清理上下文，以及为什么让主代理自己分派任务。跳过权限确认是他在虚拟机里做个人项目时的做法。
+
+DD · 2025-11-07 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzAxODcyNjEzNQ%3D%3D&mid=2247584779&idx=1&sn=6cdcaf5a2f0d482d7dc2cf84dbe43383
+
+### [Claude Code 2.1 发布：一口气更新了80多个功能特性](articles/ab9a9f5277c148ceb/)
+作者介绍 Claude Code 2.1 的 Skills 热重载、回复语言、自动续写、MCP 动态更新和 Vim 操作，并给出升级与日志泄露检查建议。
+
+未署名 · 日期未注明 · Cubox
+https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247487828&idx=1&sn=034951b9b8e19a685149754b8d3c21cb
+
+### [这两天重度使用 opencode 后引发的一些关于 agent 的感想](articles/a6dbd1058a3a3f948/)
+作者复盘用 OpenCode 与多模型 Agent 实现 SQL 层的经历，讨论上下文组织、持续执行循环、人工介入界面，以及沙箱和测试环境对工程推进的影响。
+
+未署名 · 日期未注明 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3MjI4Njk0Ng%3D%3D&mid=2247484638&idx=1&sn=3c7b54613484607418bc8758b4468c22
+
+### [一个好的开发可能用不好 AI](articles/a7e2a66d2f3d145c2/)
+RockByte 借 Addy Osmani 的指南讨论如何向 AI 委派开发：写清目标、上下文、边界和验收标准，同时保留理解、调试与维护代码的能力。
+
+RockByte · 2026-01-30 · 技术文章
+https://juejin.cn/post/7600665529112150016
+
+### [Promoting AI agents](articles/ab5ce1f10bb62df38/)
+DHH 根据实际编程经历，讨论智能体如何借助终端、测试和工具参与开发，以及人工审阅、代码质量和适用场景带来的限制。
+
+David Heinemeier Hansson · 2026-01-07 · Cubox
+https://world.hey.com/dhh/promoting-ai-agents-3ee04945
+
+### [2026 AI First 系列（一）：从助手到智能体——代理工程时代的到来](articles/a7e7865db4183d455/)
+wquguru 介绍智能体的工具调用、工作流与自主决策分工，以及通过场景测试、运行追踪和评估持续改进系统的方法。
+
+wquguru · 日期未注明 · Cubox
+https://youmind.com/s/Q8qqsFCOAdt2sU
+
+### [Sam Altman 与开发者的一小时：GPT-5 搞砸了、招聘放缓、以及 2026 年最担心的事](articles/a0c90ba8a897659d1/)
+整理 Sam Altman 在开发者 Town Hall 的 23 个问答，涵盖编码成本、Agent 的任务验证与权限风险、模型取舍、创业分发及招聘变化。
+
+宝玉 AI（公众号） · 日期未注明 · Cubox
+https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247492537&idx=1&sn=6d7033b1f9d94c9b77977840e039d4c1
+
+### [技术简报（2026第二期英文）](articles/ad506391739896f84/)
+思想工匠选了 14 份英文资料，讨论怎样评测智能体、模型如何调用工具，还梳理了一个 vLLM 内存泄漏案例：排除 Python 和普通堆泄漏后，排查者沿着 mmap 分配追到了通信库。
+
+思想工匠 · 2026-01-28 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484726&idx=1&sn=a67ec8e237cc96e9c63cb38b0c69b5d3
+
+### [AI系统工程技术简报（2026第一期）](articles/aef743491fe7034f1/)
+思想工匠在十项导读里讨论了几个工程问题：怎样应对 AI 输出的不确定性，怎样为端侧模型选型，以及如何把代码修改和当时的提示词对应起来。
+
+思想工匠 · 2026-01-16 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484622&idx=1&sn=d62151ff929bf9393fdb1c9ad151bc96
+
+## 工程与职业
+
+### [翻译：代码日趋廉价，软件依然昂贵](articles/afc58c021dd40a285/)
+Chris Gregori 讨论 AI 编码如何催生个人与一次性软件，并分析维护、边界条件、架构和产品分发仍需付出的成本。
+
+宝玉（译）；Chris Gregori（原作者） · 2026-01-14T00:14:04.381000+00:00 · Cubox
+https://x.com/dotey/status/2011230297283584136
+
+### [给还在大厂工作的朋友 21 条忠告](articles/aa81dd79558c62cc9/)
+Addy Osmani 回顾在谷歌工作的 14 年，谈工程师怎样识别用户真正的问题、让团队达成共识，以及为什么做性能优化时，先想想哪些工作可以省掉。池建强译介。
+
+池建强 · 2026-01-08 · Cubox
+https://mp.weixin.qq.com/s?__biz=MjM5ODQ2MDIyMA%3D%3D&mid=2650733455&idx=1&sn=0edab895d6a36449b8ce5df323d1578b
+
+### [在国内，做技术的人为啥很难坐稳领导岗位？](articles/a2b1f00060a778dd7/)
+作者结合带技术团队的经历，讨论技术人员转向管理时的岗位竞争、精力分配和不确定性，并提出关注业务价值与团队成长的建议。
+
+未署名 · 日期未注明 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484539&idx=1&sn=b64dba08f19d4b8585b8bda1190d5ed2
+
+### [make things happen](articles/a2406c2c8ccd3143b/)
+作者围绕人才密度、组织协作成本与业务复杂度，讨论招聘标准、精简团队、组织解耦与明确战略对团队创造价值的影响。
+
+未署名 · 2024-02-01 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzAxNDE0MjA2OQ%3D%3D&mid=2650423216&idx=1&sn=cdc67f2bbb1b71f2941d0b6d4a987eb4
+
+### [谈一下宏大叙事能力](articles/a2a0704b846a0c8ad/)
+赵俊民以 MagicOS 几代产品为例，谈他眼中的技术愿景如何影响团队方向，又如何与用户体验脱节。他对内部投入、收益和管理动机的判断属于个人观察，未经独立核实。
+
+赵俊民 · 2026-01-05 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI3NDYwMDM4MQ%3D%3D&mid=2247484553&idx=1&sn=56ef5321e089c8d4b9b0a2c060fd267f
+
+### [远程工作半年复盘：爽是真的，代价也是真的](articles/adc9c9854ce2f81be/)
+混口饭吃卓富贵复盘半年远程工作，介绍团队协作方式、省去通勤与旅居办公的自由，也记录工作边界模糊、同事疏离和运动减少的代价。
+
+混口饭吃卓富贵 · 2026-01-14 · Cubox
+https://mp.weixin.qq.com/s/pa1vGPIJ_ruK8a2vaTiztg
+
+### [2025：生活是个缓慢受锤的过程](articles/a2049fe367db94d14/)
+芦半山反思绩效压力如何影响自己处理稳定性问题的判断。追查一次 SIGBUS 时，他借助 AI 把排查范围扩到 Hypervisor，再亲自读源码核对关键逻辑。
+
+芦半山个人 · 2026-01-01 · Cubox
+https://mp.weixin.qq.com/s?__biz=MzI4NTk1NzYwNg%3D%3D&mid=2247484025&idx=1&sn=1895ff780a6e169eb56b8be7cb81abea
+
+## 笔记与知识管理
+
+### [How I use Obsidian](articles/a47e9ab5ca52cba18/)
+Steph Ango 介绍自己的 Obsidian 工作流：少用文件夹，以链接、属性和模板组织笔记，再通过分层回顾与随机重访整理想法。
+
+Steph Ango · 日期未注明 · Cubox
+https://stephango.com/vault
+
+### [About these notes](articles/a07f1314638df84b5/)
+Andy Matuschak 把写给自己的工作笔记公开，让读者沿链接看他正在思考的问题。他也解释了为什么有些笔记缺少背景，以及为什么这套研究工具暂时只供自己使用。
+
+Andy Matuschak · 日期未注明 · Cubox
+https://notes.andymatuschak.org/About_these_notes
 
