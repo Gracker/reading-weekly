@@ -1,0 +1,15 @@
+{
+  "issue": "2026-03",
+  "revision": "r1",
+  "title": "Gracker文章精选-2026-第三期",
+  "article_count": 101,
+  "english_full_translations": 45,
+  "original_image_files": 935,
+  "epub_sha256": "509482d02869d509901ef2a726d67eaf0a43a4f020a2600afc18d1a8818b20cb",
+  "release_url": "https://github.com/Gracker/reading-weekly/releases/tag/2026-03",
+  "commit": "91ab375ae443fdd836cc88d3298d2429118a6fac",
+  "remote_asset_name": "Gracker.-2026-.epub",
+  "remote_asset_note": "GitHub净化中文资产名，PATCH改名404；中文书名在Release标题/OPF/正文；下载哈希已核验",
+  "layout_css": "months/2026-03/book.css",
+  "published_at": "2026-12-15T11:12:58.014026+08:00"
+}
