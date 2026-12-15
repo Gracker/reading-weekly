@@ -1,0 +1,9 @@
+{
+  "title": "Android渲染之SurfaceFlinger的GPU合成",
+  "author": "zhjwang",
+  "published": "2026-03-15",
+  "input_url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjQwMDYyOQ==&mid=2247483930&idx=1&sn=81e9156997b1748d64cd684f79b730b9&chksm=c3ccc5fe856a31185a4fb750720c8b3106538e6afd764daed7388988ac3dd331f2f30309ecb6&mpshare=1&scene=1&srcid=0315qLC4ulJZMNa2UIeOMXBd&sharer_shareinfo=39f8b8878382cd5530bd22eda33a3e01&sharer_shareinfo_first=39f8b8878382cd5530bd22eda33a3e01",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjQwMDYyOQ%3D%3D&mid=2247483930&idx=1&sn=81e9156997b1748d64cd684f79b730b9",
+  "lane": "Cubox",
+  "category": "技术"
+}

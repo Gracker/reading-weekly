@@ -1,0 +1,17 @@
+{
+  "title": "MeKi: Memory-based Expert Knowledge Injection for Efficient LLM Scaling",
+  "author": [
+    "Ning Ding",
+    "Fangcheng Liu",
+    "Kyungrae Kim",
+    "Linji Hao",
+    "Kyeng-Hun Lee",
+    "Hyeonmok Ko",
+    "Yehui Tang"
+  ],
+  "published": "2026-02-03",
+  "input_url": "https://www.arxiv.org/pdf/2602.03359",
+  "canonical_url": "https://arxiv.org/abs/2602.03359",
+  "lane": "论文",
+  "category": "论文与会议"
+}

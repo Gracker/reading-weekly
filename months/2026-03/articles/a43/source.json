@@ -1,0 +1,17 @@
+{
+  "title": "Fast On-device LLM Inference with NPUs",
+  "author": [
+    "Daliang Xu",
+    "Hao Zhang",
+    "Liming Yang",
+    "Ruiqi Liu",
+    "Gang Huang",
+    "Mengwei Xu",
+    "Xuanzhe Liu"
+  ],
+  "published": "2024-12-15",
+  "input_url": "https://arxiv.org/pdf/2407.05858.pdf",
+  "canonical_url": "https://arxiv.org/abs/2407.05858v2",
+  "lane": "论文",
+  "category": "论文与会议"
+}

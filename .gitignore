@@ -1,0 +1,4 @@
+
+*.epub
+.epub-qa/
+months/*/pandoc-warnings.txt

@@ -1,0 +1,9 @@
+{
+  "title": "谈一谈服务器CPU拓扑架构与Linux调度的问题",
+  "author": "独树居士",
+  "published": "2026-03-09",
+  "input_url": "https://mp.weixin.qq.com/s?__biz=Mzk0NzcwMTUwNQ==&mid=2247484944&idx=1&sn=3b5a8a6475770201d7f3832947d67795&chksm=c2fec04145daa9721424379f60467a16253d05168feda97fd46280a4518ca6b2611b10c578ee&mpshare=1&scene=1&srcid=0311cuXlDkkNKwjwnsEFVdzm&sharer_shareinfo=66fcfcde682fc5b13175f349d399dad8&sharer_shareinfo_first=a24d820988d0e33482821036529b45bc",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=Mzk0NzcwMTUwNQ%3D%3D&mid=2247484944&idx=1&sn=3b5a8a6475770201d7f3832947d67795",
+  "lane": "Cubox",
+  "category": "技术"
+}

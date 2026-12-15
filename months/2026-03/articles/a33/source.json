@@ -1,0 +1,13 @@
+{
+  "title": "PocketLLM: Enabling On-Device Fine-Tuning for Personalized LLMs",
+  "author": [
+    "Dan Peng",
+    "Zhihui Fu",
+    "Jun Wang"
+  ],
+  "published": "2024-08-15",
+  "input_url": "https://aclanthology.org/2024.privatenlp-1.10.pdf",
+  "canonical_url": "https://aclanthology.org/2024.privatenlp-1.10.pdf",
+  "lane": "论文",
+  "category": "论文与会议"
+}

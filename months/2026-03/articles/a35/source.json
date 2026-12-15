@@ -1,0 +1,16 @@
+{
+  "title": "Chain-of-Tools: Utilizing Massive Unseen Tools in the CoT Reasoning of Frozen Language Models",
+  "author": [
+    "Mengsong Wu",
+    "Tong Zhu",
+    "Han Han",
+    "Xiang Zhang",
+    "Wenbiao Shao",
+    "Wenliang Chen"
+  ],
+  "published": "2025-03-21",
+  "input_url": "https://arxiv.org/pdf/2503.16779",
+  "canonical_url": "https://arxiv.org/abs/2503.16779",
+  "lane": "论文",
+  "category": "论文与会议"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "I built a 2x faster lexer, then discovered I/O was the real bottleneck",
+  "author": "Modestas Valauskas",
+  "published": "2026-01-13",
+  "input_url": "https://modulovalue.com/blog/syscall-overhead-tar-gz-io-performance/",
+  "canonical_url": "https://modulovalue.com/blog/syscall-overhead-tar-gz-io-performance",
+  "lane": "技术文章",
+  "category": "视频学习"
+}
