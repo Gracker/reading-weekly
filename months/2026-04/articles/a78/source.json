@@ -1,0 +1,9 @@
+{
+  "title": "深度解析 Claude Code 在 Prompt / Context / Harness 的设计与实践",
+  "author": null,
+  "published": null,
+  "input_url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247559627&idx=1&sn=7847089f5135e5060953f013fa56fd4f&chksm=e8123f44b86b31085d59f034d89026e60b7d7b3460bb5daccf9f8331c4d04523d57344728cfc&mpshare=1&scene=1&srcid=0420VsdS1SgPX4EpjiO88sth&sharer_shareinfo=cbda7307c84708a6a502ca4340315769&sharer_shareinfo_first=cbda7307c84708a6a502ca4340315769",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA%3D%3D&mid=2247559627&idx=1&sn=7847089f5135e5060953f013fa56fd4f",
+  "lane": "Cubox",
+  "category": "技术与 AI 文章"
+}

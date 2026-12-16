@@ -1,0 +1,18 @@
+{
+  "title": "LAMeD: LLM-generated Annotations for Memory Leak Detection",
+  "author": [
+    "Ekaterina Shemetova",
+    "Ilya Shenbin",
+    "Ivan Smirnov",
+    "Anton Alekseev",
+    "Alexey Rukhovich",
+    "Sergey Nikolenko",
+    "Vadim Lomshakov",
+    "Irina Piontkovskaya"
+  ],
+  "published": "2025-05-05",
+  "input_url": "https://arxiv.org/abs/2505.02376",
+  "canonical_url": "https://arxiv.org/abs/2505.02376v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "DynamicsLLM: a Dynamic Analysis-based Tool for Generating Intelligent Execution Traces Using LLMs to Detect Android Behavioural Code Smells",
+  "author": [
+    "Houcine Abdelkader Cherief",
+    "Florent Avellaneda",
+    "Naouel Moha"
+  ],
+  "published": "2026-04-12",
+  "input_url": "https://arxiv.org/abs/2604.10661",
+  "canonical_url": "https://arxiv.org/abs/2604.10661v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

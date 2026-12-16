@@ -1,0 +1,9 @@
+{
+  "title": "深入剖析 Android 音频录音：从 AudioFlinger 到 HAL 的完整之旅",
+  "author": "马哥",
+  "published": null,
+  "input_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg==&mid=2247494447&idx=1&sn=9c787336166fc3867d52d7f005db8b60&chksm=c3cd6c56f0e22c0e18d1fae9203b82071134dd05ea9581fce1af496b4f8a26490ffa8b1e40a1&mpshare=1&scene=1&srcid=0420nZTTF4fbcWWgx3AdV0LJ&sharer_shareinfo=a9ff307745cd426adf3067d12503da26&sharer_shareinfo_first=a15c248facbf993f9bd9c95490f29650",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzkzOTQ4NDUyNg%3D%3D&mid=2247494447&idx=1&sn=9c787336166fc3867d52d7f005db8b60",
+  "lane": "Cubox",
+  "category": "技术与 AI 文章"
+}

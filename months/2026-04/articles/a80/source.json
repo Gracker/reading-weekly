@@ -1,0 +1,9 @@
+{
+  "title": "深度解析 Hermes Agent 如何实现“自进化”及其 Prompt / Context / Harness 的设计实践",
+  "author": null,
+  "published": null,
+  "input_url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247559664&idx=1&sn=2c26ac0a4898e4c986d289a543808dd7&chksm=e8b699b0a77441c597820ed286082959cbf2ea0e6766009bac99e50d816ae4e93eaa5b50ba03&mpshare=1&scene=1&srcid=0424MbVOX5OYIe2Y20REAILt&sharer_shareinfo=d7f1dbfd25cfe86d16cc7116b0cb6142&sharer_shareinfo_first=d7f1dbfd25cfe86d16cc7116b0cb6142",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA%3D%3D&mid=2247559664&idx=1&sn=2c26ac0a4898e4c986d289a543808dd7",
+  "lane": "Cubox",
+  "category": "技术与 AI 文章"
+}

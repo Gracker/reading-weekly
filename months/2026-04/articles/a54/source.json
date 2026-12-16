@@ -1,0 +1,16 @@
+{
+  "title": "LeakGuard: Detecting Memory Leaks Accurately and Scalably",
+  "author": [
+    "Hongliang Liang",
+    "Luming Yin",
+    "Guohao Wu",
+    "Yuxiang Li",
+    "Qiuping Yi",
+    "Lei Wang"
+  ],
+  "published": "2025-04-06",
+  "input_url": "https://arxiv.org/abs/2504.04422",
+  "canonical_url": "https://arxiv.org/abs/2504.04422v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

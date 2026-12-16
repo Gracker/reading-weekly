@@ -1,0 +1,9 @@
+{
+  "title": "深入 Android RecyclerView 缓存机制：从四级缓存到 Prefetch 的性能设计",
+  "author": null,
+  "published": null,
+  "input_url": "https://mp.weixin.qq.com/s?__biz=Mzg4MDc0MTg5Mg==&mid=2247484395&idx=1&sn=023cfc7687474b8148517674d6d64901&chksm=ceb11382c01997e316a617afbbc537441fe1d5a3ed212d469123008deb34fbea02a929a77ad8&mpshare=1&scene=1&srcid=0416sdc7syFZAjRhrGV912o0&sharer_shareinfo=c15d41df355349dd4e70c5d8edc23c20&sharer_shareinfo_first=c15d41df355349dd4e70c5d8edc23c20",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=Mzg4MDc0MTg5Mg%3D%3D&mid=2247484395&idx=1&sn=023cfc7687474b8148517674d6d64901",
+  "lane": "Cubox",
+  "category": "技术与 AI 文章"
+}

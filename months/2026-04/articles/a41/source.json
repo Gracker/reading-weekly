@@ -1,0 +1,27 @@
+{
+  "title": "MobileLLM-Flash: Latency-Guided On-Device LLM Design for Industry Scale Deployment",
+  "author": [
+    "Hanxian Huang",
+    "Igor Fedorov",
+    "Andrey Gromov",
+    "Bernard Beckerman",
+    "Naveen Suda",
+    "David Eriksson",
+    "Maximilian Balandat",
+    "Rylan Conway",
+    "Patrick Huber",
+    "Chinnadhurai Sankar",
+    "Ayushi Dalmia",
+    "Zechun Liu",
+    "Lemeng Wu",
+    "Tarek Elgamal",
+    "Adithya Sagar",
+    "Vikas Chandra",
+    "Raghuraman Krishnamoorthi"
+  ],
+  "published": "2026-03-16",
+  "input_url": "https://arxiv.org/abs/2603.15954",
+  "canonical_url": "https://arxiv.org/abs/2603.15954v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+  "author": [
+    "Tianbao Xie",
+    "Danyang Zhang",
+    "Jixuan Chen",
+    "Xiaochuan Li",
+    "Siheng Zhao",
+    "Ruisheng Cao",
+    "Toh Jing Hua",
+    "Zhoujun Cheng",
+    "Dongchan Shin",
+    "Fangyu Lei",
+    "Yitao Liu",
+    "Yiheng Xu",
+    "Shuyan Zhou",
+    "Silvio Savarese",
+    "Caiming Xiong",
+    "Victor Zhong",
+    "Tao Yu"
+  ],
+  "published": "2024-04-11",
+  "input_url": "https://arxiv.org/abs/2404.07972",
+  "canonical_url": "https://arxiv.org/abs/2404.07972v2",
+  "lane": "论文",
+  "category": "论文与会议"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark",
+  "author": [
+    "Sondos Mahmoud Bsharat",
+    "Mukul Ranjan",
+    "Aidar Myrzakhan",
+    "Jiacheng Liu",
+    "Bowei Guo",
+    "Shengkun Tang",
+    "Zhuang Liu",
+    "Yuanzhi Li",
+    "Zhiqiang Shen"
+  ],
+  "published": "2025-03-27",
+  "input_url": "https://arxiv.org/abs/2503.20786",
+  "canonical_url": "https://arxiv.org/abs/2503.20786v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}
