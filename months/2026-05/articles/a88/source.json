@@ -23,5 +23,6 @@
   "input_url": "https://arxiv.org/abs/2605.27761",
   "canonical_url": "https://arxiv.org/abs/2605.27761v1",
   "lane": "论文",
+  "arxiv_metadata_title": "AndroidDaily: A Verifiable Benchmark for Mobile GUI Agents on Real-World Closed-Source Applications",
   "category": "论文与会议"
 }

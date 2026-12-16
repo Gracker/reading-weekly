@@ -253,13 +253,13 @@ int main() {
   StartStartupTracing();  // 在 session 创建前调用
 
   // 这些事件在 session 建立前就写入
-  CustomDataSource::Trace([](auto& ctx) {
+  CustomDataSource::Trace([ {
     ctx.NewTracePacket()->set_timestamp(41);
   });
 
   auto session = StartTracing();
   // session 建立后的事件
-  CustomDataSource::Trace([](auto& ctx) {
+  CustomDataSource::Trace([ {
     ctx.NewTracePacket()->set_timestamp(42);
   });
 }

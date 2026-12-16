@@ -10,5 +10,6 @@
   "input_url": "https://arxiv.org/abs/2604.09083",
   "canonical_url": "https://arxiv.org/abs/2604.09083v1",
   "lane": "论文",
+  "arxiv_metadata_title": "EdgeFlow: Fast Cold Starts for LLMs on Mobile Devices",
   "category": "论文与会议"
 }

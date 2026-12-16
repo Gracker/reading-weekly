@@ -1,0 +1,12 @@
+{
+  "issue": "2026-05",
+  "revision": "r1",
+  "title": "Gracker文章精选-2026-第五期",
+  "article_count": 88,
+  "epub_sha256": "e1bb0bb9ebb9daa86f721dd09054af53340c8f2531bd6cb0e6fe33ee4f8edc51",
+  "release_url": "https://github.com/Gracker/reading-weekly/releases/tag/2026-05",
+  "commit": "5706324fd4b6eeed98ec714b620f5df2486d872a",
+  "remote_asset_name": "Gracker.-2026-.epub",
+  "quality_gate": "88篇精品（high/medium全收）",
+  "published_at": "2026-12-17"
+}

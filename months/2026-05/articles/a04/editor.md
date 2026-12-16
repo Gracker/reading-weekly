@@ -7,4 +7,4 @@
 原文缺陷与限定：
 - 页面标注日期 September 28, 2025（source.json 记为 2025-09-28）。
 - 正文从「Technical taste is different…」开始，页面 section 内未重复包含 h1 标题。
-- 脚注链接 `[↩](#fnref-N)` 指向页内锚点，脱离原页后不可跳转。
+- 脚注链接 `↩` 指向页内锚点，脱离原页后不可跳转。

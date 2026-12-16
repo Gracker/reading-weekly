@@ -3001,7 +3001,7 @@ There are a couple reasons we want to write this down. First, historical knowled
 
 On knowledge loss, when we've seen viral Twitter threads or other viral stories about what happened at some tech company, when we look into what happened, the most widely spread stories are usually quite wrong, generally for banal reasons. One reason is that outrageously exaggerated stories are more likely to go viral, so those are the ones that tend to be remembered. Another is that [there's a cottage industry of former directors / VPs who tell self-aggrandizing stories about all the great things they did that, to put it mildly, frequently distort the truth](https://twitter.com/copyconstruct/status/1353487786163097601) (although there's nothing stopping ICs from doing this, the most spread false stories we see tend to come from people on the management track). In both cases, there's a kind of [Gresham's law of stories in play](https://en.wikipedia.org/wiki/Gresham%27s_law), where incorrect stories tend to win out over correct stories.
 
-And even when making a genuine attempt to try to understand what happened, it turns out that knowledge is lost fairly quickly. For this and other incident analysis projects we've done, links to documents and tickets from the past few years tend to work (90%+ chance), but older links are less likely to work, with the rate getting pretty close to 0% by the time we're looking at things from 2012. Sometimes, people have things squirreled away in locked down documents, emails, etc. but those will often link to things that are now completely dead, and figuring out what happened requires talking to a bunch of people who will, [due to the nature of human memory, give you inconsistent stories that you need to piece together](https://www.pnas.org/content/114/30/7758)[1.
+And even when making a genuine attempt to try to understand what happened, it turns out that knowledge is lost fairly quickly. For this and other incident analysis projects we've done, links to documents and tickets from the past few years tend to work (90%+ chance), but older links are less likely to work, with the rate getting pretty close to 0% by the time we're looking at things from 2012. Sometimes, people have things squirreled away in locked down documents, emails, etc. but those will often link to things that are now completely dead, and figuring out what happened requires talking to a bunch of people who will, [due to the nature of human memory, give you inconsistent stories that you need to piece together](https://www.pnas.org/content/114/30/7758)1.
 
 On looking at things from a specific angle, while looking at failures broadly and classifying and collating all failures is useful（原文为站内绝对链接，EPUB 中转纯文本）, it's also useful to drill down into certain classes of failures. For example, when Rebecca Isaacs and Dan Luu did an (internal, non-public) analysis of Twitter failover tests (from 2018 to 2020), which found a number of things that led to operational changes. In some sense, there was no new information in the analysis since the information we got all came from various documents that already existed, but putting into one place made a number of patterns obvious that weren't obvious when looking at incidents one at a time across multiple years.
 
@@ -3013,7 +3013,7 @@ As for why we might want to look at cache failures (as opposed to failures in ot
 >
 > In my first six months, every time I restarted a cache server, it was a `SEV-0` by today's standards. On a good day, you might have 95% Success Rate (SR) [for external requests to the site] if I restarted one cache ...
 
-Also, the vast majority of Twitter cache is (a fork of) memcached[2, which is widely used elsewhere, making the knowledge more generally applicable than if we discussed a fully custom Twitter system.
+Also, the vast majority of Twitter cache is (a fork of) memcached2, which is widely used elsewhere, making the knowledge more generally applicable than if we discussed a fully custom Twitter system.
 
 More generally, caches are nice source of relatively clean real-world examples of common distributed systems failure modes because of how simple caches are. Conceptually, a cache server is a high-throughput, low-latency RPC server plus a library that manages data, such as memory and/or disk and key value indices. For in memory caches, the data management side should be able to easily outpace the RPC side (a naive in-memory key-value library should be able to hit millions of QPS per core, whereas a naive RPC server that doesn't use userspace networking, batching and/or pipelining, etc. will have problems getting to 1/10th that level of performance). Because of the simplicity of everything outside of the RPC stack, cache can be thought of as an approximation of nearly pure RPC workloads, which are frequently important in heavily service-oriented architectures.
 
@@ -3422,7 +3422,7 @@ With respect to the kinds of things discussed in this post, Pelikan has had more
 
 关于知识流失，当我们看到疯传的 Twitter 讨论串或其他关于某科技公司所发生之事的热门故事时，去查证实际发生的情况，往往会发现流传最广的故事通常错得相当离谱，原因一般也平淡无奇。原因之一是，夸张到离谱的故事更容易疯传，所以被记住的往往是那些故事。另一个原因是，[有一批前总监/VP 形成了一门小产业，讲述自己做过种种伟大事迹的自吹自擂的故事，说得客气一点，这些故事经常歪曲事实](https://twitter.com/copyconstruct/status/1353487786163097601)（虽然 IC（个人贡献者）这么做也毫无障碍，但我们看到传播最广的假故事往往来自管理路线的人）。在这两种情况下，都存在某种[故事的格雷欣法则](https://en.wikipedia.org/wiki/Gresham%27s_law)：错误的故事往往胜过正确的故事。
 
-即使真正尝试去弄清楚当时发生了什么，知识也流失得相当快。在我们做过的这次以及其他事故分析项目中，指向近几年文档和工单的链接大多还能用（90% 以上的概率），但更老的链接失效概率更高，到查看 2012 年左右的内容时，可用率已经非常接近 0%。有时，人们会把一些东西锁在受限文档、邮件等里面，但这些内容往往链接到如今已经彻底失效的东西，要弄清当时发生了什么，就得去问很多人，而[由于人类记忆的特性，他们会给出前后不一致的说法，需要你自己拼凑](https://www.pnas.org/content/114/30/7758)[1。
+即使真正尝试去弄清楚当时发生了什么，知识也流失得相当快。在我们做过的这次以及其他事故分析项目中，指向近几年文档和工单的链接大多还能用（90% 以上的概率），但更老的链接失效概率更高，到查看 2012 年左右的内容时，可用率已经非常接近 0%。有时，人们会把一些东西锁在受限文档、邮件等里面，但这些内容往往链接到如今已经彻底失效的东西，要弄清当时发生了什么，就得去问很多人，而[由于人类记忆的特性，他们会给出前后不一致的说法，需要你自己拼凑](https://www.pnas.org/content/114/30/7758)1。
 
 关于从特定角度切入来看问题，虽然广泛地审视故障并对所有故障进行分类和整理是有用的（原文为站内绝对链接，EPUB 中转纯文本），深入钻取某一类故障也同样有价值。例如，Rebecca Isaacs 和 Dan Luu 对 Twitter 的故障转移测试（2018 年到 2020 年）做了一次（内部的、未公开的）分析，发现了一些促成运维变更的问题。从某种意义上说，这次分析并没有带来新信息，因为我们得到的信息全部来自已有的各种文档，但把它们汇集到一处，使得一些模式变得显而易见——而跨越多年逐个看待事故时，这些模式并不明显。
 
@@ -3434,7 +3434,7 @@ With respect to the kinds of things discussed in this post, Pelikan has had more
 >
 > 在我入职的头六个月里，每次我重启一台缓存服务器，按今天的标准都算是一次 `SEV-0`。运气好的时候，我重启一台缓存后，外部请求的成败率（SR）可能还有 95%……
 
-此外，Twitter 的缓存绝大部分是 memcached（或其分支）[2，memcached 在其他地方也被广泛使用，因此比起讨论 Twitter 完全自研的系统，这些知识更具普遍适用性。
+此外，Twitter 的缓存绝大部分是 memcached（或其分支）2，memcached 在其他地方也被广泛使用，因此比起讨论 Twitter 完全自研的系统，这些知识更具普遍适用性。
 
 更宽泛地说，由于缓存本身非常简单，它是常见分布式系统故障模式在真实世界中相对干净示例的一个不错来源。从概念上讲，缓存服务器是一个高吞吐、低延迟的 RPC 服务器，再加上一个管理数据（如内存和/或磁盘以及键值索引）的库。对于内存缓存来说，数据管理一侧应该能轻松跑赢 RPC 一侧（一个朴素的内存键值库应该能在每核上达到数百万 QPS，而一个不使用用户态网络、批处理和/或流水线等技术的朴素 RPC 服务器，能达到其十分之一的性能都会有困难）。由于 RPC 栈之外的一切都很简单，缓存可以被视为近似纯 RPC 负载的一种近似，而在重度面向服务的架构中，这类负载往往非常重要。
 
@@ -4199,7 +4199,7 @@ In other words, our disagreement comes down to a difference in *values*. I wrote
 
 ### What engineering taste actually is
 
-Almost every decision in software engineering is a tradeoff. You’re rarely picking between two options where one is strictly better. Instead, each option has its own benefits and downsides. Often you have to make hard tradeoffs between engineering *values*: past a certain point, you cannot easily increase performance without harming readability, for instance[1.
+Almost every decision in software engineering is a tradeoff. You’re rarely picking between two options where one is strictly better. Instead, each option has its own benefits and downsides. Often you have to make hard tradeoffs between engineering *values*: past a certain point, you cannot easily increase performance without harming readability, for instance1.
 
 Really understanding this point is (in my view) the biggest indicator of maturity in software engineering. Immature engineers are rigid about their decisions. They think it’s always better to do X or Y. Mature engineers are usually willing to consider both sides of a decision, because they know that both sides come with different benefits. The trick is not deciding if technology X is better than Y, but whether the benefits of X outweigh Y *in this particular case*.
 
@@ -4223,7 +4223,7 @@ In my view, **your engineering taste is composed of the set of engineering value
 
 **Development speed**. If I need to extend the system, how fast can it be done? Can most engineers work on it, or does it require a domain expert?
 
-There are many other engineering values: elegance, modern-ness, use of open source, monetary cost of keeping the system running, and so on. All of these are important, but **no engineer cares equally about all of these things.** Your taste is determined by which of these values you rank highest. For instance, if you value speed and correctness more than development speed, you are likely to prefer Rust over Python. If you value scalability over portability, you are likely to argue for a heavy investment in your host’s (e.g. AWS) particular quirks and tooling. If you value resiliency over speed, you are likely to want to split your traffic between different regions. And so on[2.
+There are many other engineering values: elegance, modern-ness, use of open source, monetary cost of keeping the system running, and so on. All of these are important, but **no engineer cares equally about all of these things.** Your taste is determined by which of these values you rank highest. For instance, if you value speed and correctness more than development speed, you are likely to prefer Rust over Python. If you value scalability over portability, you are likely to argue for a heavy investment in your host’s (e.g. AWS) particular quirks and tooling. If you value resiliency over speed, you are likely to want to split your traffic between different regions. And so on2.
 
 It’s possible to break these values down in a more fine-grained way. Two engineers who both deeply care about readability could disagree because one values short functions and the other values short call-stacks. Two engineers who both care about correctness could disagree because one values exhaustive test suites and the other values formal methods. But the principle is the same — there are lots of possible engineering values to care about, and because they are often in tension, each engineer is forced to take some more seriously than others.
 
@@ -4241,7 +4241,7 @@ One interesting consequence of this is that engineers with bad taste are like br
 
 Good taste is a lot more elusive than technical ability. That’s because, unlike technical ability, good taste is the ability to select the right set of engineering values **for the particular technical problem you’re facing**. It’s thus much harder to identify if someone has good taste: you can’t test it with toy problems, or by asking about technical facts. You need there to be a real problem, with all of its messy real-world context.
 
-You can tell you have good taste if the projects you’re working on succeed. If you’re not meaningfully contributing to the design of a project (maybe you’re just doing ticket-work), you can tell you have good taste if the projects where you agree with the design decisions succeed, and the projects where you disagree are rocky. Importantly, you need a set of different kinds of projects. If it’s just the one project, or the same kind of project over again, you might just be a good fit for that. Even if you go through many different kinds of projects, that’s no guarantee that you have good taste in domains you’re less familiar with[3.
+You can tell you have good taste if the projects you’re working on succeed. If you’re not meaningfully contributing to the design of a project (maybe you’re just doing ticket-work), you can tell you have good taste if the projects where you agree with the design decisions succeed, and the projects where you disagree are rocky. Importantly, you need a set of different kinds of projects. If it’s just the one project, or the same kind of project over again, you might just be a good fit for that. Even if you go through many different kinds of projects, that’s no guarantee that you have good taste in domains you’re less familiar with3.
 
 How do you develop good taste? It’s hard to say, but I’d recommend working on a variety of things, paying close attention to which projects (or which parts of the project) are easy and which parts are hard. You should focus on **flexibility**: try not to acquire strong universal opinions about the right way to write software. What good taste I have I acquired pretty slowly. Still, I don’t see why you couldn’t acquire it fast. I’m sure there are prodigies with taste beyond their experience in programming, just as there are prodigies in other domains.
 
@@ -4251,13 +4251,13 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 
 1. Of course this isn’t always true. There are win-win changes where you can improve several usually-opposing values at the same time. But mostly we’re not in that position.
 
-   [↩
+   ↩
 2. Like I said above, different projects will obviously demand a different set of values. But the engineers working on those projects will still have to draw the line somewhere, and they’ll rely on their own taste to do that.
 
-   [↩
+   ↩
 3. That said, I do think good taste is somewhat transferable. I don’t have much personal experience with this so I’m leaving it in a footnote, but if you’re flexible and attentive to the details in domain A, you’ll probably be flexible and attentive to the details in domain B.
 
-   [↩
+   ↩
 
 
 ### 全文中译
@@ -4286,7 +4286,7 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 
 ### 工程品味究竟是什么
 
-软件工程中几乎每一个决策都是权衡。你很少会在两个选项之间挑选，其中一个严格优于另一个。相反，每个选项都有各自的好处和坏处。你常常不得不在工程*价值观*之间做艰难的权衡：比如超过某个程度后，你无法在不损害可读性的情况下轻松提升性能[1。
+软件工程中几乎每一个决策都是权衡。你很少会在两个选项之间挑选，其中一个严格优于另一个。相反，每个选项都有各自的好处和坏处。你常常不得不在工程*价值观*之间做艰难的权衡：比如超过某个程度后，你无法在不损害可读性的情况下轻松提升性能1。
 
 真正理解这一点（在我看来）是软件工程成熟度的最大标志。不成熟的工程师对自己的决策很僵硬。他们认为做 X 或 Y 总是更好的。成熟的工程师通常愿意考虑决策的两面，因为他们知道两面都有不同的好处。关键不在于判断技术 X 是否比 Y 好，而在于判断 X 的好处*在这个具体场景下*是否超过 Y。
 
@@ -4310,7 +4310,7 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 
 **开发速度（Development speed）**。如果我需要扩展这个系统，能多快完成？是否大多数工程师都能在其上开发，还是必须依赖某个领域专家？
 
-还有许多其他工程价值：优雅、新颖、开源的使用、系统运行的金钱成本等等。这些都很重要，但**没有工程师会同等在意所有这些事情。**你的品味取决于你把这些价值中的哪一项排在最高。例如，如果你把正确性和可靠性看得比开发速度更重，你可能会更偏爱 Rust 而不是 Python。如果你把可扩展性看得比可移植性更重，你可能会主张在宿主环境（如 AWS）的特定怪癖和工具上重度投入。如果你把韧性看得比速度更重，你可能会希望把流量拆分到不同区域。诸如此类[2。
+还有许多其他工程价值：优雅、新颖、开源的使用、系统运行的金钱成本等等。这些都很重要，但**没有工程师会同等在意所有这些事情。**你的品味取决于你把这些价值中的哪一项排在最高。例如，如果你把正确性和可靠性看得比开发速度更重，你可能会更偏爱 Rust 而不是 Python。如果你把可扩展性看得比可移植性更重，你可能会主张在宿主环境（如 AWS）的特定怪癖和工具上重度投入。如果你把韧性看得比速度更重，你可能会希望把流量拆分到不同区域。诸如此类2。
 
 可以对这些价值做更细粒度的拆解。两个都极其看重可读性的工程师也可能产生分歧，因为一个看重短函数，另一个看重短的调用栈。两个都看重正确性的工程师也可能产生分歧，因为一个看重详尽的测试套件，另一个看重形式化方法。但原则是一样的——可供在意的技术价值有很多，而它们之间常常互相冲突，所以每个工程师都不得不对其中一些比其他的更较真。
 
@@ -4328,7 +4328,7 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 
 好品味比技术能力更难捉摸。这是因为，与技术能力不同，好品味是**针对你所面临的具体技术问题**选对一组工程价值的能力。因此判断一个人是否有好品味要难得多：你没法用玩具问题来测试，也没法靠提问技术事实来测试。你需要一个真实的问题，连同它所有乱糟糟的真实世界语境。
 
-如果你参与的项目成功了，就说明你有好品味。如果你并没有实质性地参与某个项目的设计（也许你只是在做工单杂活），那么判断方法是：你认同其设计决策的项目成功了，而你不认同的项目磕磕绊绊。重要的是，你需要经历多种不同类型的项目。如果只有一个项目，或者反复做同一类项目，你可能只是恰好适合那一类。即便你经历过许多不同类型的项目，也不能保证你在自己不太熟悉的领域拥有好品味[3。
+如果你参与的项目成功了，就说明你有好品味。如果你并没有实质性地参与某个项目的设计（也许你只是在做工单杂活），那么判断方法是：你认同其设计决策的项目成功了，而你不认同的项目磕磕绊绊。重要的是，你需要经历多种不同类型的项目。如果只有一个项目，或者反复做同一类项目，你可能只是恰好适合那一类。即便你经历过许多不同类型的项目，也不能保证你在自己不太熟悉的领域拥有好品味3。
 
 如何培养好的品味（good taste）？这很难说，但我建议去做各种各样的事情，密切留意哪些项目（或项目的哪些部分）容易、哪些部分困难。你应该注重**灵活性**：尽量不要对写软件的正确方式形成强烈的普适性看法。我所拥有的那点好品味，是相当缓慢地获得的。尽管如此，我看不出你为什么不能很快获得它。我确信有些人在编程上的品味超出了他们的经验，正如其他领域也有天才一样。
 
@@ -4338,13 +4338,13 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 
 1. 当然，这并不总是成立。存在双赢的改动，你可以同时改进几个通常相互对立的价值（values）。但大多数时候，我们并不处于那种处境。
 
-[↩
+↩
 2. 正如我上面所说，不同的项目显然会要求不同的一套价值。但在这些项目上工作的工程师仍然必须在某处划出界线，而他们会依靠自己的品味来做到这一点。
 
-[↩
+↩
 3. 话虽如此，我确实认为好品味在一定程度上是可迁移的。我在这方面没有太多个人经验，所以把它放在脚注里，但如果你在领域 A 里灵活且注重细节，你在领域 B 里大概也会灵活且注重细节。
 
-[↩
+↩
 
 
 ### 编者说明
@@ -4358,7 +4358,7 @@ edit: this post got quite a few comments on [Hacker News](https://news.ycombinat
 原文缺陷与限定：
 - 页面标注日期 September 28, 2025（source.json 记为 2025-09-28）。
 - 正文从「Technical taste is different…」开始，页面 section 内未重复包含 h1 标题。
-- 脚注链接 `[↩` 指向页内锚点，脱离原页后不可跳转。
+- 脚注链接 `↩` 指向页内锚点，脱离原页后不可跳转。
 
 
 
