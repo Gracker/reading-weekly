@@ -1,0 +1,18 @@
+{
+  "title": "McNdroid: A Longitudinal Multimodal Benchmark for Robust Drift Detection in Android Malware",
+  "author": [
+    "Md Mahmuduzzaman Kamol",
+    "Jesus Lopez",
+    "Saeefa Rubaiyet Nowmi",
+    "Emilia Rivas",
+    "Md Ahsanul Haque",
+    "Edward Raff",
+    "Aritran Piplai",
+    "Mohammad Saidur Rahman"
+  ],
+  "published": "2026/05/07",
+  "input_url": "https://arxiv.org/abs/2605.06894",
+  "canonical_url": "https://arxiv.org/abs/2605.06894v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

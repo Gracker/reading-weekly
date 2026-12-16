@@ -1,0 +1,9 @@
+{
+  "title": "The Great Stream Fix: Interleaving Writes in Seastar with AI-Powered Invariants Tracing",
+  "author": "Pavel \"Xemul\" Emelyanov",
+  "published": "2026-04-21",
+  "input_url": "https://www.scylladb.com/2026/04/21/interleaving-writes-in-seastar/",
+  "canonical_url": "https://www.scylladb.com/2026/04/21/interleaving-writes-in-seastar/",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章"
+}

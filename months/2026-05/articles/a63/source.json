@@ -1,0 +1,16 @@
+{
+  "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
+  "author": [
+    "Haozhan Tang",
+    "Xiuqi Zhu",
+    "Xinyin Zhang",
+    "Boxun Li",
+    "Virginia Smith",
+    "Kevin Kuo"
+  ],
+  "published": "2026/05/08",
+  "input_url": "https://arxiv.org/abs/2605.07111",
+  "canonical_url": "https://arxiv.org/abs/2605.07111v2",
+  "lane": "论文",
+  "category": "论文与会议"
+}

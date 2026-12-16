@@ -1,0 +1,18 @@
+{
+  "title": "Layer-wise LoRA fine-tuning: a similarity metric approach",
+  "author": [
+    "Keith Ando Ogawa",
+    "Bruno Lopes Yamamoto",
+    "Lucas Lauton de Alcantara",
+    "Lucas Pellicer",
+    "Rosimeire Pereira Costa",
+    "Edson Bollis",
+    "Anna Helena Reali Costa",
+    "Artur Jordao"
+  ],
+  "published": "2026/02/05",
+  "input_url": "https://arxiv.org/abs/2602.05988",
+  "canonical_url": "https://arxiv.org/abs/2602.05988v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

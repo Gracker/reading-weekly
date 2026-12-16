@@ -1,0 +1,30 @@
+{
+  "title": "LongCoT: Benchmarking Long-Horizon Chain-of-Thought Reasoning",
+  "author": [
+    "Sumeet Ramesh Motwani",
+    "Daniel Nichols",
+    "Charles London",
+    "Peggy Li",
+    "Fabio Pizzati",
+    "Acer Blake",
+    "Hasan Hammoud",
+    "Tavish McDonald",
+    "Akshat Naik",
+    "Alesia Ivanova",
+    "Vignesh Baskaran",
+    "Ivan Laptev",
+    "Ruben Glatt",
+    "Tal Ben-Nun",
+    "Philip Torr",
+    "Natasha Jaques",
+    "Ameya Prabhu",
+    "Brian Bartoldson",
+    "Bhavya Kailkhura",
+    "Christian Schroeder de Witt"
+  ],
+  "published": "2026/04/15",
+  "input_url": "https://arxiv.org/abs/2604.14140",
+  "canonical_url": "https://arxiv.org/abs/2604.14140v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

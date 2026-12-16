@@ -1,0 +1,27 @@
+{
+  "title": "AndroidDaily: A Verifiable Benchmark for Mobile GUI Agents on Real-World Closed-Source Applications",
+  "author": [
+    "YiFan Sui",
+    "Xin Huang",
+    "Hongbing Li",
+    "Fang Xu",
+    "Jiahe Lv",
+    "Haolong Yan",
+    "Yeqing Shen",
+    "Litao Liu",
+    "Zhimin Fan",
+    "Ziyang Meng",
+    "Jia Wang",
+    "Junbo Qi",
+    "Kaijun Tan",
+    "Zheng Ge",
+    "Xiangyu Zhang",
+    "Daxin Jiang",
+    "Osamu Yoshie"
+  ],
+  "published": "2026/05/26",
+  "input_url": "https://arxiv.org/abs/2605.27761",
+  "canonical_url": "https://arxiv.org/abs/2605.27761v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}

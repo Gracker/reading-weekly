@@ -1,0 +1,19 @@
+{
+  "title": "BatteryLife: A Comprehensive Dataset and Benchmark for Battery Life Prediction",
+  "author": [
+    "Ruifeng Tan",
+    "Weixiang Hong",
+    "Jiayue Tang",
+    "Xibin Lu",
+    "Ruijun Ma",
+    "Xiang Zheng",
+    "Jia Li",
+    "Jiaqiang Huang",
+    "Tong-Yi Zhang"
+  ],
+  "published": "2025/02/26",
+  "input_url": "https://arxiv.org/abs/2502.18807",
+  "canonical_url": "https://arxiv.org/abs/2502.18807v7",
+  "lane": "论文",
+  "category": "论文与会议"
+}

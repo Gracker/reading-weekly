@@ -1,0 +1,21 @@
+{
+  "title": "MedAide：医疗场景意图感知的多智能体协作框架",
+  "author": [
+    "Dingkang Yang",
+    "Jinjie Wei",
+    "Mingcheng Li",
+    "Jiyao Liu",
+    "Lihao Liu",
+    "Ming Hu",
+    "Junjun He",
+    "Yakun Ju",
+    "Wei Zhou",
+    "Yang Liu",
+    "Lihua Zhang"
+  ],
+  "published": "2024/10/16",
+  "input_url": "https://arxiv.org/abs/2410.12532",
+  "canonical_url": "https://arxiv.org/abs/2410.12532v3",
+  "lane": "论文",
+  "category": "论文与会议"
+}

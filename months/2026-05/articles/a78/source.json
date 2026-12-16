@@ -1,0 +1,16 @@
+{
+  "title": "Dissecting the Impact of Mobile DVFS Governors on LLM Inference Performance and Energy Efficiency",
+  "author": [
+    "Zongpu Zhang",
+    "Pranab Dash",
+    "Y. Charlie Hu",
+    "Qiang Xu",
+    "Jian Li",
+    "Haibing Guan"
+  ],
+  "published": "2025/07/02",
+  "input_url": "https://arxiv.org/abs/2507.02135",
+  "canonical_url": "https://arxiv.org/abs/2507.02135v1",
+  "lane": "论文",
+  "category": "论文与会议"
+}
