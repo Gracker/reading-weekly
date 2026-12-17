@@ -1,0 +1,10 @@
+{
+  "title": "调试性能——“硬件的哪一部分变慢了？”",
+  "author": "AWS Graviton Getting Started",
+  "published": "",
+  "input_url": "https://github.com/aws/aws-graviton-getting-started/blob/main/perfrunbook/debug_hw_perf.md",
+  "canonical_url": "https://github.com/aws/aws-graviton-getting-started/blob/main/perfrunbook/debug_hw_perf.md",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

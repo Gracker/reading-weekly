@@ -1,0 +1,18 @@
+{
+  "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+  "author": [
+    "Guanyu Cai",
+    "Ruiming Tian",
+    "Lang Yang",
+    "Zhouhong Ren",
+    "Jinliang Yuan",
+    "Lingkun Li",
+    "Jiliang Wang"
+  ],
+  "published": "2026-07-06",
+  "input_url": "https://arxiv.org/abs/2607.05475",
+  "canonical_url": "https://arxiv.org/abs/2607.05475",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

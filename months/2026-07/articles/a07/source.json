@@ -1,0 +1,14 @@
+{
+  "title": "Lost in Migration: Exposing Android Framework Vulnerabilities in Parallel Java-Kotlin Implementations",
+  "author": [
+    "Rui Li",
+    "Wenrui Diao",
+    "Debin Gao"
+  ],
+  "published": "2026-06-05",
+  "input_url": "https://arxiv.org/abs/2606.07420",
+  "canonical_url": "https://arxiv.org/abs/2606.07420",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "medium"
+}

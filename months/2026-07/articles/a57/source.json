@@ -1,0 +1,10 @@
+{
+  "title": "Parsing Protobuf at 2+GB/s: How I Learned To Love Tail Calls in C",
+  "author": "Josh Haberman",
+  "published": "2021-04-21",
+  "input_url": "https://blog.reverberate.org/2021/04/21/musttail-efficient-interpreters.html",
+  "canonical_url": "https://blog.reverberate.org/2021/04/21/musttail-efficient-interpreters.html",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

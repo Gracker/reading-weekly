@@ -1,0 +1,10 @@
+{
+  "title": "为代码使用大页的性能收益（Utilizing Huge Pages for Code）",
+  "author": "Denis Bakhvalov",
+  "published": "2022-09-01",
+  "input_url": "https://easyperf.net/blog/2022/09/01/Utilizing-Huge-Pages-For-Code",
+  "canonical_url": "https://easyperf.net/blog/2022/09/01/Utilizing-Huge-Pages-For-Code",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

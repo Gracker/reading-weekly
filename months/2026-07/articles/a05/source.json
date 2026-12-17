@@ -1,0 +1,16 @@
+{
+  "title": "WOOTdroid: Whole-system Online On-device Tracing for Android",
+  "author": [
+    "Simon Althaus",
+    "Nikolaos Alexopoulos",
+    "Max Mühlhäuser",
+    "Christian Reuter",
+    "Ephraim Zimmer"
+  ],
+  "published": "2026-04-30",
+  "input_url": "https://arxiv.org/abs/2604.27830",
+  "canonical_url": "https://arxiv.org/abs/2604.27830",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

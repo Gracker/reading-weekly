@@ -1,0 +1,23 @@
+{
+  "title": "Ariadne: A Hotness-Aware and Size-Adaptive Compressed Swap Technique for Fast Application Relaunch and Reduced CPU Usage on Mobile Devices",
+  "author": [
+    "Yu Liang",
+    "Aofeng Shen",
+    "Chun Jason Xue",
+    "Riwei Pan",
+    "Haiyu Mao",
+    "Nika Mansouri Ghiasi",
+    "Qingcai Jiang",
+    "Rakesh Nadig",
+    "Lei Li",
+    "Rachata Ausavarungnirun",
+    "Mohammad Sadrosadati",
+    "Onur Mutlu"
+  ],
+  "published": "2025-02-18",
+  "input_url": "https://arxiv.org/abs/2502.12826",
+  "canonical_url": "https://arxiv.org/abs/2502.12826",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

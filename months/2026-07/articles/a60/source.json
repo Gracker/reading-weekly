@@ -1,0 +1,10 @@
+{
+  "title": "The PMCs of EC2: Measuring IPC",
+  "author": "Brendan Gregg",
+  "published": "2017-05-04",
+  "input_url": "https://brendangregg.com/blog/2017-05-04/the-pmcs-of-ec2.html",
+  "canonical_url": "https://brendangregg.com/blog/2017-05-04/the-pmcs-of-ec2.html",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}
