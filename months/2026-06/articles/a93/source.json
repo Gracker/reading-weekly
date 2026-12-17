@@ -1,0 +1,17 @@
+{
+  "title": "FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation",
+  "author": [
+    "Yinpeng Wu",
+    "Yitong Chen",
+    "Lixiang Wang",
+    "Jinyu Gu",
+    "Zhichao Hua",
+    "Yubin Xia"
+  ],
+  "published": "2026-06-22",
+  "input_url": "https://arxiv.org/abs/2606.23370",
+  "canonical_url": "https://arxiv.org/abs/2606.23370v1",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

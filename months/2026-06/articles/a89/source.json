@@ -1,0 +1,25 @@
+{
+  "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+  "author": [
+    "Maksym Andriushchenko",
+    "Alexandra Souly",
+    "Mateusz Dziemian",
+    "Derek Duenas",
+    "Maxwell Lin",
+    "Justin Wang",
+    "Dan Hendrycks",
+    "Andy Zou",
+    "Zico Kolter",
+    "Matt Fredrikson",
+    "Eric Winsor",
+    "Jerome Wynne",
+    "Yarin Gal",
+    "Xander Davies"
+  ],
+  "published": "2024-10-11",
+  "input_url": "https://arxiv.org/abs/2410.09024",
+  "canonical_url": "https://arxiv.org/abs/2410.09024v3",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

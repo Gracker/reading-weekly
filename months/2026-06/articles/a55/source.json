@@ -1,0 +1,10 @@
+{
+  "title": "两次拷贝胜过一次：为高速 TCP 回环设计 bpf_sock_splice_pair()",
+  "author": "王聪",
+  "published": "2026-06-13",
+  "input_url": "https://mp.weixin.qq.com/s/2TZc5GG6NWszOLh3POShZw",
+  "canonical_url": "https://mp.weixin.qq.com/s/2TZc5GG6NWszOLh3POShZw",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

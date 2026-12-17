@@ -1,0 +1,10 @@
+{
+  "title": "从零写OS内核 | memcg--内存 cgroup：进程被关禁闭后的内存管控",
+  "author": null,
+  "published": null,
+  "input_url": "https://mp.weixin.qq.com/s?__biz=MzAxMjQwMjA5NQ==&mid=2649478149&idx=1&sn=2654c65af90c5c346935ca152a912efe&chksm=8290b53b21d876541db18871a72542e0b065f6f16fd94141e90c2fafaa5f76d623d5d0e0d223&mpshare=1&scene=1&srcid=0601cZFvgvimuejQpwMlwKmT&sharer_shareinfo=29902562af1604f776a87d1bf6fd0d46&sharer_shareinfo_first=d0a03213329b0eae194e2e34d0d938ac",
+  "canonical_url": "https://mp.weixin.qq.com/s?__biz=MzAxMjQwMjA5NQ%3D%3D&mid=2649478149&idx=1&sn=2654c65af90c5c346935ca152a912efe",
+  "lane": "Cubox",
+  "category": "技术与 AI 文章",
+  "quality_tier": "medium"
+}

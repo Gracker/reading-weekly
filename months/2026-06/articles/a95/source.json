@@ -1,0 +1,16 @@
+{
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "author": [
+    "Akari Asai",
+    "Zeqiu Wu",
+    "Yizhong Wang",
+    "Avirup Sil",
+    "Hannaneh Hajishirzi"
+  ],
+  "published": "2023-10-17",
+  "input_url": "https://arxiv.org/abs/2310.11511",
+  "canonical_url": "https://arxiv.org/abs/2310.11511v1",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "XTrace: A Non-Invasive Dynamic Tracing Framework for Android Applications in Production",
+  "author": [
+    "Qi Hu",
+    "JiangChao Liu",
+    "Xin Yu",
+    "Lin Zhang",
+    "Edward Jiang"
+  ],
+  "published": "2025/12/25",
+  "input_url": "https://arxiv.org/abs/2512.21555",
+  "canonical_url": "https://arxiv.org/abs/2512.21555",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

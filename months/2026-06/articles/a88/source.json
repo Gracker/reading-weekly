@@ -1,0 +1,18 @@
+{
+  "title": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
+  "author": [
+    "Dongrui Liu",
+    "Yu Li",
+    "Zhonghao Yang",
+    "Peng Wang",
+    "Guanxu Chen",
+    "Jing Shao",
+    "Xia Hu"
+  ],
+  "published": "2026-05-28",
+  "input_url": "https://arxiv.org/abs/2605.29801",
+  "canonical_url": "https://arxiv.org/abs/2605.29801v1",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

@@ -1,0 +1,198 @@
+  <svg viewBox="0 0 734.35 380" xmlns="http://www.w3.org/2000/svg" role="img" style="">
+   <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    Progressive layers: Comprehensible, Operable, Observable, Traceable — each expanding agent autonomy
+   </desc>
+   <defs>
+    <marker markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+     <path d="M0,0 L7,2.5 L0,5" fill="var(--text-secondary, #888)">
+     </path>
+    </marker>
+    <mask maskUnits="userSpaceOnUse">
+     <rect x="0" y="0" width="734.35" height="380" fill="white">
+     </rect>
+     <rect x="169.47129821777344" y="12.499598503112793" width="361.0574035644531" height="20.500492095947266" fill="black" rx="2">
+     </rect>
+     <rect x="236.27406311035156" y="33.49968719482422" width="227.4518585205078" height="17.00038719177246" fill="black" rx="2">
+     </rect>
+     <rect x="-18.129981994628906" y="203.49972534179688" width="80.25996398925781" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="79.49957275390625" width="144.4650115966797" height="21.500520706176758" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="100.49971771240234" width="137.18353271484375" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="396.0000305175781" y="83.49969482421875" width="123.26124572753906" height="17.00038719177246" fill="black" rx="2">
+     </rect>
+     <rect x="396.0000305175781" y="100.49971771240234" width="158.70761108398438" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="149.49957275390625" width="156.35598754882812" height="21.500520706176758" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="170.49972534179688" width="173.48931884765625" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="416.0000305175781" y="153.49969482421875" width="133.82408905029297" height="17.00038719177246" fill="black" rx="2">
+     </rect>
+     <rect x="416.0000305175781" y="170.49972534179688" width="160.40301513671875" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="219.4995880126953" width="139.48048400878906" height="21.500520706176758" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="240.49974060058594" width="118.7220458984375" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="356.0000305175781" y="223.49969482421875" width="154.0277862548828" height="17.00038719177246" fill="black" rx="2">
+     </rect>
+     <rect x="356.0000305175781" y="240.49974060058594" width="139.94924926757812" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="289.4996032714844" width="192.48988342285156" height="21.500520706176758" fill="black" rx="2">
+     </rect>
+     <rect x="91.00000762939453" y="310.4997253417969" width="138.59764099121094" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="396.0000305175781" y="293.4997253417969" width="123.26124572753906" height="17.00038719177246" fill="black" rx="2">
+     </rect>
+     <rect x="396.0000305175781" y="310.4997253417969" width="137.18353271484375" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="654.9795532226562" y="188.49972534179688" width="74.04103088378906" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+     <rect x="234.1841583251953" y="356.4997253417969" width="232.52320861816406" height="15.50034236907959" fill="black" rx="2">
+     </rect>
+    </mask>
+   </defs>
+   <text x="350" y="28" text-anchor="middle" style="fill:rgb(26, 26, 26);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:14px;font-weight:700;text-anchor:middle;dominant-baseline:auto">
+    
+    
+    
+    从 People-Oriented 到 Agent-Oriented：四层递进原则
+   </text>
+   <text x="350" y="46" text-anchor="middle" style="fill:rgb(102, 102, 102);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">
+    
+    
+    
+    Infra 的安全能力越强，Agent 的自主空间越大
+   </text>
+   <line x1="52" y1="340" x2="52" y2="80" marker-end="url(#arr)" mask="url(#imagine-text-gaps-diiah7)" style="fill:none;stroke:rgb(136, 136, 136);color:rgb(0, 0, 0);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </line>
+   <text x="22" y="215" text-anchor="middle" transform="rotate(-90, 22, 215)" style="fill:rgb(102, 102, 102);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:600;text-anchor:middle;dominant-baseline:auto">
+    
+    
+    
+    Agent 自主空间
+   </text>
+   <rect x="75" y="70" width="580" height="60" rx="6" fill="#4a6fa5" style="fill:rgb(74, 111, 165);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </rect>
+   <text x="95" y="96" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:15px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    ④ 可追溯 Traceable
+   </text>
+   <text x="95" y="112" style="fill:rgba(255, 255, 255, 0.72);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    过程不丢失、可恢复、可回放
+   </text>
+   <text x="400" y="96" style="fill:rgba(255, 255, 255, 0.93);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:11px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    状态可恢复 · 过程可回放
+   </text>
+   <text x="400" y="112" style="fill:rgba(255, 255, 255, 0.6);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    Agent 行为 → Infra 设计质量度量
+   </text>
+   <rect x="75" y="140" width="580" height="60" rx="6" fill="#b07156" style="fill:rgb(176, 113, 86);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </rect>
+   <text x="95" y="166" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:15px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    ③ 可感知 Observable
+   </text>
+   <text x="95" y="182" style="fill:rgba(255, 255, 255, 0.72);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    Infra 把状态和结果清晰地交回 Agent
+   </text>
+   <text x="420" y="166" style="fill:rgba(255, 255, 255, 0.93);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:11px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    状态可观测 · 反馈语义丰富
+   </text>
+   <text x="420" y="182" style="fill:rgba(255, 255, 255, 0.6);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    结果可判定 · 沉默是 Agent 的敌人
+   </text>
+   <rect x="75" y="210" width="580" height="60" rx="6" fill="#3d8c84" style="fill:rgb(61, 140, 132);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </rect>
+   <text x="95" y="236" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:15px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    ② 可操作 Operable
+   </text>
+   <text x="95" y="252" style="fill:rgba(255, 255, 255, 0.72);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    Agent 能安全可靠地行动
+   </text>
+   <text x="360" y="236" style="fill:rgba(255, 255, 255, 0.93);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:11px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    可试探 · 原子可组合 · 隔离执行
+   </text>
+   <text x="360" y="252" style="fill:rgba(255, 255, 255, 0.6);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    凭证不进 sandbox · 渐进信任
+   </text>
+   <rect x="75" y="280" width="580" height="60" rx="6" fill="#7a8a55" style="fill:rgb(122, 138, 85);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </rect>
+   <text x="95" y="306" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:15px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    ① 可理解 Comprehensible
+   </text>
+   <text x="95" y="322" style="fill:rgba(255, 255, 255, 0.72);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    Agent 能建立正确的心智模型
+   </text>
+   <text x="400" y="306" style="fill:rgba(255, 255, 255, 0.93);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:11px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    概念自包含 · 环境可描述
+   </text>
+   <text x="400" y="322" style="fill:rgba(255, 255, 255, 0.6);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    
+    
+    复杂度不是问题，不一致才是
+   </text>
+   <path d="M665,85 C680,85 680,325 665,325" mask="url(#imagine-text-gaps-diiah7)" style="fill:none;stroke:rgb(153, 153, 153);color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+   </path>
+   <text x="692" y="200" text-anchor="middle" transform="rotate(90, 692, 200)" style="fill:rgb(102, 102, 102);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:600;text-anchor:middle;dominant-baseline:auto">
+    
+    
+    
+    Infra 机制保证
+   </text>
+   <text x="350" y="368" text-anchor="middle" style="fill:rgb(102, 102, 102);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, -apple-system, sans-serif;font-size:10px;font-weight:400;font-style:italic;text-anchor:middle;dominant-baseline:auto">
+    
+    
+    
+    每一层同时覆盖 API 接口设计和运行时环境两个维度
+   </text>
+  </svg>

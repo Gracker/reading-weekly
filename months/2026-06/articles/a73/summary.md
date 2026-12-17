@@ -1,0 +1,1 @@
+介绍Android面向AI代理开放的两类能力：AppFunctions让应用暴露功能，UI自动化框架让代理操作未集成的应用。

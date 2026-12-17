@@ -1,0 +1,19 @@
+{
+  "title": "RUBAS: Rubric-Based Reinforcement Learning for Agent Safety",
+  "author": [
+    "Xian Qi Loye",
+    "Qinglin Su",
+    "Zhexin Zhang",
+    "Shiyao Cui",
+    "Qi Zhu",
+    "Fei Mi",
+    "Hongning Wang",
+    "Minlie Huang"
+  ],
+  "published": "2026-06-02",
+  "input_url": "https://arxiv.org/abs/2606.04051",
+  "canonical_url": "https://arxiv.org/abs/2606.04051v1",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}

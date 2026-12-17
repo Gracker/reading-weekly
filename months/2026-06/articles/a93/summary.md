@@ -1,0 +1,1 @@
+针对TrustZone保护端侧LLM推理开销大的问题，提出FlexServe：把安全资源访问权与管理权解耦，让普通OS可分配回收Flex-Mem与Flex-NPU，平均首token延迟提速约10倍。

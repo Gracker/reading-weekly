@@ -1,0 +1,25 @@
+{
+  "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "author": [
+    "Qingyun Wu",
+    "Gagan Bansal",
+    "Jieyu Zhang",
+    "Yiran Wu",
+    "Beibin Li",
+    "Erkang Zhu",
+    "Li Jiang",
+    "Xiaoyun Zhang",
+    "Shaokun Zhang",
+    "Jiale Liu",
+    "Ahmed Awadallah",
+    "Ryen W. White",
+    "Doug Burger",
+    "Chi Wang"
+  ],
+  "published": "2023-10-03",
+  "input_url": "https://arxiv.org/abs/2308.08155",
+  "canonical_url": "https://arxiv.org/abs/2308.08155v2",
+  "lane": "论文",
+  "category": "论文与会议",
+  "quality_tier": "high"
+}
