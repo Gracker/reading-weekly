@@ -1,0 +1,20 @@
+html { font-size: 100%; }
+body { font-size: 1em; line-height: 1.7; text-align: left; margin: 0.5em 1em; }
+h1 { font-size: 1.6em; }
+h2 { font-size: 1.35em; }
+h3 { font-size: 1.15em; }
+img { max-width: 100%; height: auto; }
+figure { margin: 0.5em 0; text-align: center; }
+figcaption { font-size: 0.85em; text-align: center; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; text-align: left; font-size: 0.85em; line-height: 1.5; background: #f5f5f5; padding: 0.5em; }
+code, code span { font-family: "SFMono-Regular", Menlo, Consolas, monospace; overflow-wrap: anywhere; word-break: break-word; white-space: pre-wrap; }
+code { font-size: 0.9em; }
+pre code { font-size: 1em; background: none; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85em; overflow-wrap: anywhere; }
+th, td { border: 1px solid #999; padding: 2px 5px; text-align: left; vertical-align: top; }
+blockquote { margin: 0.5em 1em; font-size: 0.95em; }
+a { word-break: break-word; }
+
+pre span { white-space: pre-wrap; overflow-wrap: anywhere; }
+.textart pre, .textart code, .textart pre span { white-space: pre !important; overflow-wrap: normal !important; }
+.textart { overflow-x: auto; }

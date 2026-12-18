@@ -1,0 +1,10 @@
+{
+  "title": "JDK 27 G1/Parallel/Serial GC changes",
+  "author": "Thomas Schatzl",
+  "published": "2026-08-10",
+  "input_url": "https://tschatzl.github.io/2026/08/10/jdk27-g1-serial-parallel-gc-changes.html",
+  "canonical_url": "https://tschatzl.github.io/2026/08/10/jdk27-g1-serial-parallel-gc-changes.html",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

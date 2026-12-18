@@ -1,0 +1,10 @@
+{
+  "title": "H5游戏多进程隔离：如何解决Android内存激增与进程冻结问题前言 将WebView塞进独立子进程，或许是解决H5游戏",
+  "author": "红尘伴蝶舞",
+  "published": "2026-07-29",
+  "input_url": "https://juejin.cn/post/7667595929017958450",
+  "canonical_url": "https://juejin.cn/post/7667595929017958450",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "medium"
+}

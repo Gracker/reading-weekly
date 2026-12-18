@@ -1,0 +1,10 @@
+{
+  "title": "Android 系统启动机制（二）：init.rc 不是普通脚本，service、action 和 property 怎样驱动启动？",
+  "author": "小明的运行时",
+  "published": "2026-08-17",
+  "input_url": "https://juejin.cn/post/7674881198007271459",
+  "canonical_url": "https://juejin.cn/post/7674881198007271459",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

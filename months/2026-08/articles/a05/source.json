@@ -1,0 +1,10 @@
+{
+  "title": "Android 系统启动机制（一）：init 到底是什么？为什么它不是普通 Native Service？从 PID 1",
+  "author": "小明的运行时",
+  "published": "2026-08-16",
+  "input_url": "https://juejin.cn/post/7674078470029295656",
+  "canonical_url": "https://juejin.cn/post/7674078470029295656",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

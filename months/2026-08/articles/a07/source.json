@@ -1,0 +1,10 @@
+{
+  "title": "Android 系统启动机制（五）：system_server 是 init 启动的，还是 Zygote fork 出来的？",
+  "author": "小明的运行时",
+  "published": "2026-08-30",
+  "input_url": "https://juejin.cn/post/7679264879620374568",
+  "canonical_url": "https://juejin.cn/post/7679264879620374568",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "为什么你写的 Compose 性能不好？在 Compose 中，每当组合函数读取的状态发生变化时，该函数就有可能被重新执",
+  "author": "RockByte",
+  "published": "2026-04-28",
+  "input_url": "https://juejin.cn/post/7633328194579300362",
+  "canonical_url": "https://juejin.cn/post/7633328194579300362",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

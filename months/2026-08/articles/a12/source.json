@@ -1,0 +1,10 @@
+{
+  "title": "Binder 实战（九）：一次调用变慢，到底卡在客户端、驱动、Binder 线程还是 Handler？",
+  "author": "小明的运行时",
+  "published": "2026-08-04",
+  "input_url": "https://juejin.cn/post/7669998887132463123",
+  "canonical_url": "https://juejin.cn/post/7669998887132463123",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}
