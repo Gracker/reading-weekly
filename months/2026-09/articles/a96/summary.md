@@ -1,0 +1,1 @@
+安卓13 systrace多出VSYNC-appSf：作者追AOSP提交，说明sf的EventThread拆分缘由，以及WindowAnimator为何改用sf的vsync。

@@ -1,0 +1,10 @@
+{
+  "title": "Android 系统启动机制（六）：Zygote 创建 App 为什么走 Socket？哪些是源码事实，哪些是架构解释？",
+  "author": "小明的运行时",
+  "published": "2026-09-05",
+  "input_url": "https://juejin.cn/post/7681511201547255842",
+  "canonical_url": "https://juejin.cn/post/7681511201547255842",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

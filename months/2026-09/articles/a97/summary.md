@@ -1,0 +1,1 @@
+梳理BoostFramework的perfHint、perfLockAcquire、perfLockRelease三接口：参数、XML配置匹配、opcode速查、日志解读和常见问题。

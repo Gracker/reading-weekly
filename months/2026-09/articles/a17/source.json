@@ -1,0 +1,10 @@
+{
+  "title": "架构测试为何需要双视图架构测试只靠字节码或源码扫描都不够：本文剖析 Gradle 构建图与 Kotlin 源代码两种视角",
+  "author": "稀有猿诉",
+  "published": "2026-09-06",
+  "input_url": "https://juejin.cn/post/7681675659220287514",
+  "canonical_url": "https://juejin.cn/post/7681675659220287514",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

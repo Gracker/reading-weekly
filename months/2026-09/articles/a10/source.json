@@ -1,0 +1,10 @@
+{
+  "title": "QSB-118: Dom0 arbitrary code execution in qvm-copy-to",
+  "author": "Qubes OS",
+  "published": "2026-08-29T00:00:00+00:00",
+  "input_url": "https://qubes-os.org/news/2026/08/29/qsb-118",
+  "canonical_url": "https://qubes-os.org/news/2026/08/29/qsb-118",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "high"
+}

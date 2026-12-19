@@ -1,0 +1,10 @@
+{
+  "title": "Android 系统启动机制（七）：进入 SystemServer.main() 以后，system_server 还是一个空进程吗？",
+  "author": "小明的运行时",
+  "published": "2026-09-06",
+  "input_url": "https://juejin.cn/post/7681897078311108623",
+  "canonical_url": "https://juejin.cn/post/7681897078311108623",
+  "lane": "技术文章",
+  "category": "技术与 AI 文章",
+  "quality_tier": "medium"
+}
