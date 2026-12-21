@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "issue": "2026-10",
+  "month": "2026-10",
+  "title": "Gracker文章精选-2026-第十期",
+  "language": "zh-CN",
+  "revision": "r1",
+  "article_count": 2,
+  "translation_count": 1,
+  "articles": [
+    {
+      "id": "01",
+      "index": 1,
+      "ref": "X10-084",
+      "source_id": "x:2106561874645111284",
+      "category": "AI 洞察与实践",
+      "directory": "articles/01-pi-compaction",
+      "title": "从零开始理解上下文压缩（How Compaction Works in Pi）【译】",
+      "author": "小墨同学（@xiaomovps，翻译整理）",
+      "published": "2026-10-04T01:47:43.000Z",
+      "input_url": "https://x.com/xiaomovps/status/2106561874645111284",
+      "canonical_url": "https://x.com/i/article/2106559618654908417",
+      "lane": "x-bookmarks",
+      "has_translation": false,
+      "files": {
+        "editor.md": "aa96d3bd6c640b5d07f19fa9573225b252001b4950498c3ef158720710b23ec2",
+        "images/01.jpg": "fb6620b5c31e8e58844443adc8c62cb70dcb30b87b28e22ab78203a9af0ff701",
+        "images/02.jpg": "1ef3eff657f606070f4f5175fc8fce4b4398280038a63170df295272b06599f9",
+        "images/03.jpg": "224b36f95010230bda4917284dba7f792f46904108693f2bb8fba013a7e8fbaa",
+        "images/cover.jpg": "e3e245f64ec5cb4c23e95c0e516aad05a6126f69324a93698039b8d6d64e4dab",
+        "original.md": "941acc2946ca99c06bbaa3a55df481c0e13538f5f887398885c92308922edb1e",
+        "source.json": "2d2c33d342e6d068cc3e4b770626e7ad2382dcecf3db97f0f4f3f48923d5f7ed",
+        "summary.md": "fee2348bcc5fdba37ffe0e812c1daebf95d96fcdfd61f9905eb83fb60ee341a1"
+      }
+    },
+    {
+      "id": "02",
+      "index": 2,
+      "ref": "T10-014",
+      "source_id": "urlsha256:5a158a8d77435422c21e1adf3800403b64e2425a88c4cc856e4a3f18edf4d275",
+      "category": "AI 洞察与实践",
+      "directory": "articles/02-low-rank-vocab",
+      "title": "Fun with low-rank vocab matrices (and a bonus test loss reduction?)",
+      "author": "Giles Thomas",
+      "published": "2026-10-09T16:00:00+0000",
+      "input_url": "https://www.gilesthomas.com/2026/10/low-rank-vocab-matrices",
+      "canonical_url": "https://www.gilesthomas.com/2026/10/low-rank-vocab-matrices",
+      "lane": "技术文章",
+      "has_translation": true,
+      "files": {
+        "editor.md": "6bfb0c5d31c8b392eea3d084b9a3d4a6daa23e55e0965b0aba57c247042c8382",
+        "images/lora.svg": "4054e9e718cc36c6deaa07b7b16ebb6e6ec6462a731139472d39d11aebb96aa5",
+        "original.md": "269ffc5ebe0022744f1b7955b61c572f22c5d1be0b7c922d93a63a973ad3581d",
+        "source.json": "f5ca53a0178af0a1ce88b590f4112ae8f6674aed4ad910f4725d6fc09f2add3e",
+        "summary.md": "5e34a4e21719719294d6d68ad93ece6621de5911377f9cd85203a884f4de8e77",
+        "translation.md": "32b1d839b815d346821822de3165d5bdb703378733f7a4a606b510a63430094d"
+      }
+    }
+  ],
+  "stats": {
+    "candidates": 208,
+    "unique_keys": 208,
+    "by_lane": {
+      "技术文章": {
+        "medium": 81,
+        "low": 36,
+        "high": 27,
+        "total": 144
+      },
+      "调研": {
+        "low": 33,
+        "medium": 2,
+        "high": 1,
+        "total": 36
+      },
+      "X 文章": {
+        "high": 4,
+        "medium": 8,
+        "low": 2,
+        "total": 14
+      },
+      "Cubox": {
+        "high": 3,
+        "medium": 8,
+        "low": 3,
+        "total": 14
+      }
+    },
+    "by_tier": {
+      "medium": {
+        "withheld_reprint_unresolved": 9,
+        "parked": 77,
+        "selected": 1,
+        "excluded": 12
+      },
+      "low": {
+        "parked": 74
+      },
+      "high": {
+        "withheld_reprint_unresolved": 10,
+        "parked": 14,
+        "excluded": 9,
+        "withheld_internal_report": 1,
+        "selected": 1
+      }
+    },
+    "outcomes": {
+      "withheld_reprint_unresolved": 19,
+      "parked": 165,
+      "selected": 2,
+      "excluded": 21,
+      "withheld_internal_report": 1
+    },
+    "selected": 2,
+    "by_category": {
+      "AI 洞察与实践": 2
+    },
+    "selected_lanes": {
+      "x-bookmarks": 1,
+      "技术文章": 1
+    },
+    "technical_exceptions": 0,
+    "limit": 100
+  },
+  "epub_sha256": "9eec81a1580454a7ad404718371bc9a456cf9c8e9657057f4796f461e8cff317",
+  "epub_bytes": 821932,
+  "asset": "Gracker-2026-10.epub",
+  "epubcheck": {
+    "version": "5.4.0",
+    "FATAL": 0,
+    "ERROR": 0,
+    "WARNING": 0,
+    "INFO": 0
+  },
+  "layout": {
+    "profile_sha256": "c1b86dd936ad8cac756524fbde319ce15bbb7a9806b52a11c45ec69c75c5b842",
+    "css_sha256": "5b598886ed1ddeaf701f31dd6a877b9c885a8473e4212d24f46ddb3ed193754b"
+  }
+}

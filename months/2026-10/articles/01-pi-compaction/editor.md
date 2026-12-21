@@ -1,0 +1,1 @@
+Earendil Engineering 原作，小墨同学翻译整理并借助 AI 制作配图。文末英文授权说明意为「经 Earendil 许可改编并翻译」（本书编者借助 AI 补译）。本书按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 收录[中文译作及适配内容](https://x.com/i/article/2106559618654908417)，另加篇首总结、图中文字转写和本注，未改动译者正文与原图。
