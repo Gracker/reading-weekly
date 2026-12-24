@@ -1,0 +1,9 @@
+{
+  "lane": "X 文章",
+  "input_url": "https://x.com/sitinme/status/2112722502845878345",
+  "canonical_url": "https://github.com/sit-in/awesome-grokbot-playbooks/blob/17bcfab2a67ea68ab07a4d6b09f9f40c38e11a63/.collab/LOOP.md",
+  "author": "awesome-grokbot-playbooks contributors",
+  "published": "2026-10-22T04:18:32Z",
+  "version": "17bcfab2a67ea68ab07a4d6b09f9f40c38e11a63",
+  "title": "协作 Loop 协议（Claude Code ⇄ Grok Bot）"
+}
