@@ -1,0 +1,1 @@
+Giles Thomas，[20 years of blogging](https://www.gilesthomas.com/2026/11/20-years-of-blogging)，2026 年 11 月 10 日。© 2006–2026 Giles Thomas。原作采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。阅读精选编者借助 AI 翻译，恢复原文链接，将站内相对地址转为完整地址。

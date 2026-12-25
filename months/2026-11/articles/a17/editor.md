@@ -1,0 +1,1 @@
+表里的价格、上下文和榜分，来源列写的是官博、产品文档或论坛，这篇没有附上那些页面的原文段落。API 上下文写 1M，Antigravity 写不超过 512K，两行要分开读。企业档有 Neon 单模，Orchestrator 一栏写的是无。本机没有跑对照。Carbon 促销价是否仍有效，以及 Ultra 账号上 XHigh 和大约 100K 截断是否已修复，作者标为未决。SWE-sweep 从 12.8% 到 39% 按表中 Google intro 摘录，换一套运行壳不能默认同一数字。AI Studio Android 不在这篇核对范围内。
