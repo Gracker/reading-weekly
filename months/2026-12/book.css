@@ -1,0 +1,212 @@
+@font-face {
+  font-family: ReaderHan;
+  src: url("fonts/ReaderHan-Regular.otf") format("opentype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: ReaderHan;
+  src: url("fonts/ReaderHan-Bold.otf") format("opentype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: ReaderMono;
+  src: url("fonts/ReaderMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: ReaderMono;
+  src: url("fonts/ReaderMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+body {
+  font-family: Georgia, ReaderHan, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.78;
+  margin: 1em 5%;
+  text-align: start;
+  line-break: strict;
+  overflow-wrap: break-word;
+  orphans: 2;
+  widows: 2;
+}
+article, nav, .front { max-width: 40em; margin: 0 auto; }
+p { margin: .76em 0; }
+h1, h2, h3, h4, h5, h6, .kicker, .byline, .label, figcaption {
+  font-family: "Helvetica Neue", ReaderHan, "PingFang SC", sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.42;
+  font-weight: 700;
+  margin: 1.55em 0 .6em;
+  page-break-after: avoid;
+  break-after: avoid;
+  text-align: start;
+  hyphens: none;
+}
+h1 { font-size: 1.54em; margin: .4em 0; }
+h2 { font-size: 1.31em; }
+h3 { font-size: 1.17em; }
+h4 { font-size: 1.08em; }
+h5 { font-size: 1.04em; }
+h6 { font-size: 1em; }
+.kicker, .label, figcaption b { color: #32655e; font-weight: 700; }
+.kicker { font-size: .88em; letter-spacing: .09em; margin: 1.2em 0 .6em; }
+.front { margin-top: 12%; }
+.front h1 { padding-top: .8em; border-top: .06em solid; }
+.byline, .jump { font-size: .91em; line-height: 1.65; }
+.byline .jump { font-size: 1em; margin-left: 1em; }
+.byline time { display: inline-block; }
+.byline a { display: inline-block; white-space: nowrap; }
+.abstract {
+  margin: 1.25em 0 1.5em;
+  padding: .85em 0;
+  font-size: .96em;
+  border-top: .07em solid #8d9d98;
+  border-bottom: .07em solid #8d9d98;
+}
+.divider { border-top: .13em solid; padding-top: .7em; }
+#translation { page-break-before: always; }
+#editor > div, .annotation, .foot, .supplement, figcaption {
+  font-size: .94em;
+  line-height: 1.68;
+}
+#editor > div, .annotation, .supplement, blockquote {
+  margin: 1.12em 0;
+  padding-left: .9em;
+  border-left: .15em solid #8d9d98;
+}
+blockquote { font-size: 1em; }
+blockquote > :first-child, aside > :first-child { margin-top: 0; }
+blockquote > :last-child, aside > :last-child { margin-bottom: 0; }
+.ref { vertical-align: super; font-size: .8em; line-height: 0; }
+a { color: inherit; text-decoration: underline; text-underline-offset: .14em; }
+a, .run, td, th, code, pre {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  hyphens: none;
+}
+pre, code {
+  font-family: ReaderMono, Menlo, Consolas, ReaderHan, "PingFang SC", monospace;
+  font-size: .94em;
+  font-variant-ligatures: none;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-align: left;
+}
+pre {
+  margin: 1.05em 0;
+  border-left: .16em solid #8d9d98;
+  background-color: rgba(115,133,129,.10);
+  padding: .72em .62em;
+  line-height: 1.62;
+  white-space: pre-wrap;
+  tab-size: 4;
+  word-break: break-word;
+  page-break-inside: auto;
+}
+pre code { font-size: 1em; white-space: inherit; line-height: inherit; }
+code { background-color: rgba(115,133,129,.10); }
+pre code { background: transparent; }
+ol, ul { margin: .8em 0; padding-left: 1.55em; }
+li { margin: .34em 0; }
+li > p { margin: .38em 0; }
+li ol, li ul { margin: .38em 0; }
+nav ol { padding: 0; list-style: none; }
+nav li > span { display: block; margin: 1.6em 0 .6em; font-weight: 700; }
+nav a { text-decoration: none; }
+nav li li { margin: .6em 0; }
+table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  line-height: 1.55;
+  font-size: .94em;
+}
+th, td { padding: .5em .3em; text-align: start; vertical-align: top; border-bottom: .07em solid #8d9d98; }
+th { border-top: .1em solid; }
+tr { page-break-inside: avoid; }
+figure { margin: 1.3em 0; }
+img { max-width: 100%; height: auto; display: block; margin: .7em auto; page-break-inside: avoid; }
+figure img { page-break-after: avoid; }
+figcaption { margin-top: .65em; }
+hr { border: 0; border-top: .08em solid #8d9d98; width: 30%; margin: 1.8em auto; }
+@media (prefers-color-scheme: dark) {
+  .kicker, .label, figcaption b { color: inherit; }
+  pre, code { background-color: rgba(161,185,181,.12); }
+  pre code { background: transparent; }
+}
+@media (min-width: 46em) {
+  body { margin: 2.25em 7%; }
+  pre { padding: .95em 1.15em; }
+}
+
+/* Keep wrapped spaces inside the line box, including terminal column padding. */
+pre, pre code { white-space: break-spaces; }
+.foot { margin: .85em 0; }
+.foot em { font-style: normal; }
+.foot strong { font-weight: 400; }
+.foot p > a:first-child { font-weight: 700; }
+h1, h2, h3, h4 { text-wrap: balance; }
+@media (max-width: 42em) {
+  .align { letter-spacing: -.47em; }
+  .remark {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 0 .38em 1em;
+  }
+  /* The getconf column begins at character 36. Move it to 24 on small screens. */
+  .pad13 { letter-spacing: -0.5538em; }
+  .pad14 { letter-spacing: -0.5143em; }
+  .pad16 { letter-spacing: -0.4500em; }
+  .pad17 { letter-spacing: -0.4235em; }
+  .pad18 { letter-spacing: -0.4000em; }
+  table.compare, .compare tbody, .compare tr, .compare td { display: block; }
+  .compare thead { display: none; }
+  .compare tr { border-bottom: .07em solid #8d9d98; padding: .62em 0; }
+  .compare td { border: 0; padding: .14em 0; }
+  .compare td:first-child { font-weight: 700; margin-bottom: .28em; }
+  .compare td[data-column]::before {
+    content: attr(data-column);
+    display: inline-block;
+    min-width: 4.3em;
+    font-weight: 700;
+    margin-right: .25em;
+  }
+  .compare td[data-column] { padding-left: 4.55em; text-indent: -4.55em; }
+  .compare td[data-column]::before { text-indent: 0; }
+}
+
+pre .line {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 100%;
+  padding-left: 1.65em;
+  text-indent: -1.65em;
+}
+pre .rule { word-break: break-all; }
+@media (min-width: 42.01em) {
+  .compare th:first-child { width: 15%; }
+}
+
+.byline a{display:inline;white-space:normal} img,video{max-width:100%;height:auto} video{display:block;margin:.6em 0} nav li li li {margin-left:1em;font-size:.94em} .diagram{white-space:pre;overflow-x:auto} .diagram code{white-space:pre} .diagramwrap{overflow-x:auto} .diagramwrap table{min-width:35em}
+@media (max-width: 44em) {
+ table.fields, table.fields tbody, table.fields tr, table.fields td {display:block;width:auto;box-sizing:border-box;}
+ table.fields thead {display:none;}
+ table.fields tr {margin:1em 0; border-top:1px solid #8d9d98; page-break-inside:auto;}
+ table.fields td {padding:.36em 0; border:0;}
+ table.fields td:before {content:attr(data-col);display:block;font-weight:700;margin-bottom:.15em;}
+ table.fields td:first-child {background-color:rgba(125,145,140,.10);padding:.5em;}
+}
+.byline a {word-break:normal;overflow-wrap:anywhere;}
+
+.equation {overflow-x:auto;display:block;max-width:100%;padding:.38em 0;}
+span.shortmath {display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;}
+math {font-family:math;}
+.footnotes {margin-top:2em;}
+.footnotes ol {padding-left:1.65em;} .footnotes ul {padding-left:1.1em;}
+.equation, .shortmath, pre {scrollbar-width:thin;}
+article a,article code,article h1,article h2,article h3, nav a {overflow-wrap:anywhere;} blockquote,figure{max-width:100%;box-sizing:border-box} pre.diagram {overflow-x:auto} pre.diagram code{white-space:pre} span[id]{scroll-margin-top:1em;}
+@media(max-width:44em){.diagramwrap table.fields{min-width:0}} pre:not(.diagram), pre:not(.diagram) code{white-space:pre-wrap;overflow-wrap:anywhere;} .fnmark{font-size:.86em;vertical-align:super} .byline a{word-break:normal;overflow-wrap:anywhere} .ref{vertical-align:super} .jump{margin-top:1.1em;} section[id] p a{overflow-wrap:anywhere;} .num{white-space:nowrap;}

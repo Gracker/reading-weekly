@@ -1,0 +1,1 @@
+实测六个 Gemini 进阶命令：/learn 存规则、/grill-me 追问需求、/run-workflow 编排、/swarm 协作、/btw 插问、/generative_ui 交互组件。

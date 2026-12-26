@@ -1,0 +1,8 @@
+{
+  "title": "Security and IAM roles for Claude Managed Agents",
+  "author": "Amazon Web Services",
+  "published": "",
+  "input_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-security.md",
+  "canonical_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-security.html",
+  "lane": "DeepResearch"
+}

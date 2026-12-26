@@ -1,0 +1,1 @@
+作者把 Obsidian 笔记库当 Claude Code 的工作目录，双向读写零配置；用现成 /daily、/weekly 技能，核心是写好 CLAUDE.md。

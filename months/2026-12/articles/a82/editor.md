@@ -1,0 +1,3 @@
+本篇是 AWS 官方文档（Amazon Bedrock User Guide）的一页，收的是 2026-12-06 的版本。文中写明这是预览版，IAM 操作名在正式发布前可能变化。2026-12-24 核对 AWS 在线版时，原文已有一处增写和一处改写，本稿没有并入：「限制容器能连接到哪里」一节新增一段，讲没有外网路由的子网需要哪些 VPC 端点（Amazon Bedrock、Amazon ECR、CloudWatch Logs 的接口型端点加 Amazon S3 的网关端点，不需要 AWS STS 端点），以及 Bedrock 端点策略必须允许 runtime 角色的 `bedrock:CreateAnthropicSessionConnection`、策略变更最多 10 分钟才对新连接生效；「资源标签」一节关于创建时设置标签的那句，改为针对资源类型前缀 ARN 检查，并补了一句按 ID 模式写的语句匹配不到创建。要最新版请看原址。
+
+文中形如 claude-managed-agents-bedrock-account-setup.md、data-retention.md 的链接，是同一指南的其他页面，本书没有收录，可在 docs.aws.amazon.com/bedrock/latest/userguide/ 下查阅。中译由本书编者以 AI 辅助完成，逐节对照原文；产品名、API 名、字段、策略里的 ARN 和代码保持原文。

@@ -1,0 +1,1 @@
+编者说明：推文给出的原链接 how-we-contain-claude-across-products 目前返回 404，正文据同一站点的现行地址 how-we-contain-claude 收录，标题一致。访问权限、事故经过和数字均为 Anthropic 自己的说明；成本与风险对照表按原页列出的三款产品对照排版，图内标注照原图转写，几处原图写法（Domain allowist、MTM proxy、domain V）原样保留。文中提到的未发布模型、基准分数和产品状态都是 2026-05-25 发文时的情况。
